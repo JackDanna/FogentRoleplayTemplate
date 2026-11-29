@@ -1082,7 +1082,7 @@ If in combat, the amount of wins gained from a Defending Skill remain for an ent
 
 A character takes a Serious Injury (level 3) from a poison spray. The Poison Damage Type's Defending Skill is "Endurance". The character's Endurance Dice Pool is "5d6".
 
-**Choosing the Static Wins:** If the character takes the static wins, they have 2.5 wins. That means they are able to scale down the injury to a Minor Injury (level 1).
+**Choosing the Static Wins:** If the character takes the static wins, they have 2 wins (5 / 2 = 2.5, rounded down). That means they are able to scale down the injury to a Minor Injury (level 1).
 
 **Choosing to Roll for Wins:** If the character wants to roll, they have the chance of negating the injury completely. If they rolled and got 3 wins, they would completely resist the injury. However, if they for instance only got 1 win, they would take a Medium Injury (level 2).
 
