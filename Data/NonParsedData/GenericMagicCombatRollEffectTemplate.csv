@@ -121,8 +121,8 @@ One-handed {Skill} Muzzleloading Pistol,One-handed,{Skill} Muzzleloading Pistol,
 Two-handed {Skill} Muzzleloading Pistol,Two-handed,{Skill} Muzzleloading Pistol,"{Resource}, 3",+0,+2d6,3,"Medium (Normal), Medium (Disadvantage), Medium (Super Disadvantage)",Extremely Slow,None,{DamageTypes},{Skill},"Flintlock pistols, etc...",1 Combat Round,{Skill}
 Dual-wielded {Skill} Muzzleloading Pistol,Dual-wielded,{Skill} Muzzleloading Pistol,"{Resource}, 3",+0,+3d6,3,"Mediocre (Normal), Mediocre (Disadvantage), Mediocre (Super Disadvantage)",Painfully Slow,None,{DamageTypes},{Skill},"Flintlock pistols, etc...",1 Combat Round,{Skill}
 ,,,,,,,,,,,,,,
-One-handed {Skill} Arquebus,One-handed,{Skill} Arquebus,"{Resource}, 3",+0,+0d6,4,"Long (Normal), Long (Disadvantage), Long (Super Disadvantage)",Extremely Slow,None,{DamageTypes},{Skill},Can be used as a Combat Roll.,1 Combat Round,{Skill}
-Two-handed {Skill} Arquebus,Two-handed,{Skill} Arquebus,"{Resource}, 3",+0,+2d6,4,"Long (Normal), Long (Disadvantage), Long (Super Disadvantage)",Extremely Slow,None,{DamageTypes},{Skill},Can be used as a Combat Roll.,1 Combat Round,{Skill}
+One-handed {Skill} Arquebus,One-handed,{Skill} Arquebus,"{Resource}, 3",+0,+0d6,4,"Long (Normal), Long (Disadvantage), Long (Super Disadvantage)",Extremely Slow,None,{DamageTypes},{Skill},"Matchlock long guns, etc...",1 Combat Round,{Skill}
+Two-handed {Skill} Arquebus,Two-handed,{Skill} Arquebus,"{Resource}, 3",+0,+2d6,4,"Long (Normal), Long (Disadvantage), Long (Super Disadvantage)",Extremely Slow,None,{DamageTypes},{Skill},"Matchlock long guns, etc...",1 Combat Round,{Skill}
 ,,,,,,,,,,,,,,
 One-handed {Skill} Musket,One-handed,{Skill} Musket,"{Resource}, 3",+0,+0d6,5,"Sharpshooter (Normal), Sharpshooter (Disadvantage), Sharpshooter (Super Disadvantage)",Painfully Slow,None,{DamageTypes},{Skill},Flintlock smoothbore long guns.,1 Combat Round,{Skill}
 Two-handed {Skill} Musket,Two-handed,{Skill} Musket,"{Resource}, 3",+0,+3d6,5,"Sharpshooter (Normal), Sharpshooter (Disadvantage), Sharpshooter (Super Disadvantage)",Painfully Slow,None,{DamageTypes},{Skill},Flintlock smoothbore long guns.,1 Combat Round,{Skill}
