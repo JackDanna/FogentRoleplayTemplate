@@ -514,14 +514,14 @@ For example, a Warrior and Rogue are trying to pickpocket a letter from a courie
 
 When determining what a Vocational Skill's Governing Attributes would be, it is often handy to ask what sequence of Core Skills would be required to attempt the same thing. Based on what Core Skills a character would've had to perform, you can usually infer what Governing Attributes the Vocational Skill will have. Below are some examples of Vocational Skills for certain Vocations.
 
-| Vocation |                                                     Vocational Skills Examples                                                      |                  Governing Attributes for Vocation Skills Example                   |
-| :------: | :---------------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------: |
-| Warrior  |                   Medium Melee (Athletics, Perception, Logic), Battlefield Formation Knowledge (Logic, Knowledge)                   |         Medium Melee (STR, RFX, INT), Battlefield Formation Knowledge (INT)         |
-|  Ranger  |                                   Barter (Knowledge, Persuasion), Survival Knowledge (Knowledge)                                    |                     Barter (INT, CHA), Survival Knowledge (INT)                     |
-|  Wizard  |                                                    Arcane Knowledge (Knowledge)                                                     |                               Arcane Knowledge (INT)                                |
-|  Rogue   | Lockpicking (Dexterity, Knowledge), Pickpocketing (Stealth, Dexterity, Knowledge, Logic), Infiltration Knowledge (Logic, Knowledge) | Lockpicking (RFX, INT), Pickpocketing (RFX, INT, CHA), Infiltration Knowledge (INT) |
-|  Smith   |                                             Smithing (Endurance, Dexterity, Knowledge)                                              |                              Smithing (STR, RFX, INT)                               |
-| Merchant |                                                   Barter (Knowledge, Persuasion)                                                    |                                  Barter (INT, CHA)                                  |
+| Vocation |                                                           Vocational Skills Examples                                                           |                  Governing Attributes for Vocation Skills Example                   |
+| :------: | :--------------------------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------: |
+| Warrior  |                        Medium Melee (Athletics, Perception, Logic), Battlefield Formation Knowledge (Logic, Knowledge)                         |         Medium Melee (STR, RFX, INT), Battlefield Formation Knowledge (INT)         |
+|  Ranger  |                                         Barter (Knowledge, Persuasion), Survival Knowledge (Knowledge)                                         |                     Barter (INT, CHA), Survival Knowledge (INT)                     |
+|  Wizard  |                                                          Arcane Knowledge (Knowledge)                                                          |                               Arcane Knowledge (INT)                                |
+|  Rogue   | Lockpicking (Dexterity, Knowledge), Pickpocketing (Stealth, Dexterity, Knowledge, Logic, Deception), Infiltration Knowledge (Logic, Knowledge) | Lockpicking (RFX, INT), Pickpocketing (RFX, INT, CHA), Infiltration Knowledge (INT) |
+|  Smith   |                                                   Smithing (Endurance, Dexterity, Knowledge)                                                   |                              Smithing (STR, RFX, INT)                               |
+| Merchant |                                                         Barter (Knowledge, Persuasion)                                                         |                                  Barter (INT, CHA)                                  |
 
 ### Example of creating a Vocation
 
@@ -533,7 +533,7 @@ For the Governing Attributes of Rogue, we take RFX and INT as our vocation would
 
 We add "Lockpicking" as a Vocational Skill as it is something a Rogue would do. For its Governing Attributes I give it RFX and INT, as being nimble with my fingers and understanding the mechanics of the lock would benefit this skill. We set the Skill Level to 2.
 
-We add "Pickpocketing" as a Vocational Skill as it is something a Rogue would do. For its Governing Attributes I give it RFX and INT as being nimble with my fingers and planning the perfect place to intercept the target would benefit this Skill. We set the Skill Level to 2.
+We add "Pickpocketing" as a Vocational Skill as it is something a Rogue would do. For its Governing Attributes I give it RFX, INT, and CHA, as being nimble with my fingers, planning the perfect place to intercept the target, and reading the mark would benefit this Skill. We set the Skill Level to 2.
 
 We add "Infiltration Knowledge" as a Vocational Skill, as it is something a Rogue would do. For its Governing Attributes, I give it just INT, as being more cunning would aid me as I lay out my plan. We set the Skill Level to 2.
 
@@ -546,7 +546,7 @@ Our character has 0 STR, 1 RFX, 1 INT, and 0 CHA.
 |         Rogue          |   RFX, INT    |   2   |  7d6  |
 | :--------------------: | :-----------: | :---: | :---: |
 |      Lockpicking       |   RFX, INT    |   2   |  7d6  |
-|     Pickpocketing      |   RFX, INT    |   2   |  7d6  |
+|     Pickpocketing      | RFX, INT, CHA |   2   |  7d6  |
 | Infiltration Knowledge |      INT      |   2   |  6d6  |
 |      Close Melee       | STR, RFX, INT |   1   |  7d6  |
 
