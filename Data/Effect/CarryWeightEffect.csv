@@ -1,2 +1,2 @@
 Name,Description,Duration,Source,GoverningSkillName,MaxCarryWeightBase,MaxCarryWeightPerDice,WeightClasses
-Humanoid Carry Weight,This is the description,Indefinite,Innate,Lift,0,50,"Light, Medium, Heavy, Overburdened"
+Humanoid Carry Weight,"Max Carry Weight scales with the Lift Dice Pool, 50 lb per dice.",Indefinite,Innate,Lift,0,50,"Light, Medium, Heavy, Very Heavy, Overburdened"

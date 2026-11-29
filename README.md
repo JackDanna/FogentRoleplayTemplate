@@ -2078,9 +2078,9 @@ If a character is in a certain Weight Class then the Attribute Dice Mod Effect t
 
 Each Attribute Dice Mod Effect will almost always effect the same Attributes that Movement Speed relies on, meaning a heavier Weight Class will slow a character's Movement Speed.
 
-|         Name          |       Description       |  Duration  | Source | Governing Skill Name | Max Carry Weight Base | Max Carry Weight Per Dice |           Weight Classes           |
-| :-------------------: | :---------------------: | :--------: | :----: | :------------------: | :-------------------: | :-----------------------: | :--------------------------------: |
-| Humanoid Carry Weight | This is the description | Indefinite | Innate |         Lift         |           0           |            50             | Light, Medium, Heavy, Overburdened |
+|         Name          |                           Description                            |  Duration  | Source | Governing Skill Name | Max Carry Weight Base | Max Carry Weight Per Dice |                 Weight Classes                 |
+| :-------------------: | :--------------------------------------------------------------: | :--------: | :----: | :------------------: | :-------------------: | :-----------------------: | :--------------------------------------------: |
+| Humanoid Carry Weight | Max Carry Weight scales with the Lift Dice Pool, 50 lb per dice. | Indefinite | Innate |         Lift         |           0           |            50             | Light, Medium, Heavy, Very Heavy, Overburdened |
 
 **Example:**
 
