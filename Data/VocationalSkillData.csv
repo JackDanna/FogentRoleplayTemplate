@@ -28,7 +28,7 @@ Battlefield Formation Knowledge,INT,Knowledge around the tactics and formations 
 Tracking,"RFX, INT",Covers activities related to tracking.
 Survival Knowledge,INT,Covers activities related to surviving in the wilderness.
 Lockpicking,"RFX, INT",The ability to bypass locks using tools and finesse.
-Pickpocketing,"RFX, INT",The art of stealthily lifting items from a person without their notice.
+Pickpocketing,"RFX, INT, CHA",The art of stealthily lifting items from a person without their notice.
 Infiltration Knowledge,INT,Expertise in planning and executing covert entry into secure areas.
 Barter,"INT, CHA",Covers acts related to bartering
 Smithing,"STR, RFX, INT","Covers acts related to smithing, forging, etc..."
