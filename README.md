@@ -1026,7 +1026,7 @@ Defense is used to reduce incoming injuries from Damage Types by the equivalent 
 
 If a foe has a sufficiently high Defense to a certain Damage Type, then the best course of action is to circumvent it. For instance, a knight in full plate armor would be extremely difficult to injure from injuries caused by the Slash Damage Type. In these circumstances, the most efficient way of defeating a character in heavy armor is grappling them or tripping them and holding them down, just like in real life. Another option is to use an attack with a different Damage Type, such as spraying poison mist at them, to completely circumvent their high Slash defense.
 
-|           Name            |                        Description                         |  Duration  | Source | Slash | Pierce | Bludgeon |  Hew  | Ballistic | Shockwave | Fire  | Electric | Radiant | Acid  | Cold  | Silver | Poison | Necrotic | Bleed | Suffocation | Psychic | Spiritual |
+|           Name            |                        Description                         |  Duration  | Source | Slash | Pierce | Bludgeon |  Hew  | Ballistic | Shockwave | Fire  | Electric | Radiant | Acid  | Cold  | Silver | Poison | Necrotic | Bleed | Fatigue     | Psychic | Spiritual |
 | :-----------------------: | :--------------------------------------------------------: | :--------: | :----: | :---: | :----: | :------: | :---: | :-------: | :-------: | :---: | :------: | :-----: | :---: | :---: | :----: | :----: | :------: | :---: | :---------: | :-----: | :-------: |
 | Engineering Suit Defense  | Works as Head Armor, Body Armor, Arm Armor, and Leg Armor. | Indefinite | Innate |   4   |   4    |    4     |   4   |     4     |     4     |   4   |    4     |    4    |   4   |   0   |   0    |   0    |    0     |   0   |      0      |    0    |     0     |
 |   Security Suit Defense   | Works as Head Armor, Body Armor, Arm Armor, and Leg Armor. | Indefinite | Innate |   5   |   5    |    5     |   5   |     5     |     5     |   5   |    5     |    5    |   5   |   0   |   0    |   0    |    0     |   0   |      0      |    0    |     0     |
@@ -1704,11 +1704,11 @@ Characters can be resistant to certain sources of damage.
 |     Resistance: Fatal Bleed      |      -4 to victory levels received from Bleed.       | Indefinite | Innate |
 |    Resistance: Complete Bleed    |    Negate all victory levels received from Bleed.    | Indefinite | Innate |
 |                                  |                                                      |            |        |
-|  Resistance: Minor Suffocation   |   -1 to victory levels received from Suffocation.    | Indefinite | Innate |
-|  Resistance: Medium Suffocation  |   -2 to victory levels received from Suffocation.    | Indefinite | Innate |
-| Resistance: Serious Suffocation  |   -3 to victory levels received from Suffocation.    | Indefinite | Innate |
-|  Resistance: Fatal Suffocation   |   -4 to victory levels received from Suffocation.    | Indefinite | Innate |
-| Resistance: Complete Suffocation | Negate all victory levels received from Suffocation. | Indefinite | Innate |
+|  Resistance: Minor Fatigue       |   -1 to victory levels received from Fatigue.        | Indefinite | Innate |
+|  Resistance: Medium Fatigue      |   -2 to victory levels received from Fatigue.        | Indefinite | Innate |
+| Resistance: Serious Fatigue      |   -3 to victory levels received from Fatigue.        | Indefinite | Innate |
+|  Resistance: Fatal Fatigue       |   -4 to victory levels received from Fatigue.        | Indefinite | Innate |
+| Resistance: Complete Fatigue     | Negate all victory levels received from Fatigue.     | Indefinite | Innate |
 |                                  |                                                      |            |        |
 |    Resistance: Minor Psychic     |     -1 to victory levels received from Psychic.      | Indefinite | Innate |
 |    Resistance: Medium Psychic    |     -2 to victory levels received from Psychic.      | Indefinite | Innate |
@@ -1803,10 +1803,10 @@ Characters can be susceptible to certain sources of damage.
 |    Weakness: Serious Bleed    |    +3 to the level of injury received from Bleed.    | Indefinite | Innate |
 |     Weakness: Fatal Bleed     |    +4 to the level of injury received from Bleed.    | Indefinite | Innate |
 |                               |                                                      |            |        |
-|  Weakness: Minor Suffocation  | +1 to the level of injury received from Suffocation. | Indefinite | Innate |
-| Weakness: Medium Suffocation  | +2 to the level of injury received from Suffocation. | Indefinite | Innate |
-| Weakness: Serious Suffocation | +3 to the level of injury received from Suffocation. | Indefinite | Innate |
-|  Weakness: Fatal Suffocation  | +4 to the level of injury received from Suffocation. | Indefinite | Innate |
+|  Weakness: Minor Fatigue      | +1 to the level of injury received from Fatigue.     | Indefinite | Innate |
+| Weakness: Medium Fatigue      | +2 to the level of injury received from Fatigue.     | Indefinite | Innate |
+| Weakness: Serious Fatigue     | +3 to the level of injury received from Fatigue.     | Indefinite | Innate |
+|  Weakness: Fatal Fatigue      | +4 to the level of injury received from Fatigue.     | Indefinite | Innate |
 |                               |                                                      |            |        |
 |    Weakness: Minor Psychic    |   +1 to the level of injury received from Psychic.   | Indefinite | Innate |
 |   Weakness: Medium Psychic    |   +2 to the level of injury received from Psychic.   | Indefinite | Innate |
