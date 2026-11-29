@@ -705,7 +705,7 @@ Often, an action will have multiple Ranges, usually done to denote different beh
 
 **Max Range Base:** The base amount for the Max Range.
 
-**Max Range Base:** The amount of additional Max Range per dice in the governing Skill's Dice Pool.
+**Max Range Per Dice:** The amount of additional Max Range per dice in the governing Skill's Dice Pool.
 
 |               Name                | Min Range Base | Min Range Per Dice | Max Range Base | Max Range Per Dice |
 | :-------------------------------: | :------------: | :----------------: | :------------: | :----------------: |
