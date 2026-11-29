@@ -846,8 +846,8 @@ Dice Per Uses Per Round is just a column used to give an approximation for how m
 |         Name         | Optional Max | Uses Per Round Base | Uses Per Round Per Dice | Dice Per Uses Per Round |
 | :------------------: | :----------: | :-----------------: | :---------------------: | :---------------------: |
 |        Rapid         |     None     |          0          |            1            |            1            |
-|       Swift +2       |     None     |          0          |           0.5           |            2            |
-|       Swift +1       |     None     |          0          |           0.5           |            2            |
+|       Swift +2       |     None     |          1          |           0.5           |            2            |
+|       Swift +1       |     None     |         0.5         |           0.5           |            2            |
 |        Swift         |     None     |          0          |           0.5           |            2            |
 |        Quick         |     None     |          0          |          0.34           |            3            |
 |        Steady        |     None     |          0          |          0.25           |            4            |
