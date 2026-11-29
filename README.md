@@ -852,7 +852,7 @@ Dice Per Uses Per Round is just a column used to give an approximation for how m
 |        Quick         |     None     |          0          |          0.34           |            3            |
 |        Steady        |     None     |          0          |          0.25           |            4            |
 |        Paced         |     None     |          0          |           0.2           |            5            |
-|         Slow         |     None     |          0          |          1.67           |            6            |
+|         Slow         |     None     |          0          |          0.167          |            6            |
 |    Extremely Slow    |     None     |          0          |          0.125          |            8            |
 |    Painfully Slow    |     None     |          0          |         0.0625          |           16            |
 |   One Use Example    |     None     |          1          |            0            |          None           |
