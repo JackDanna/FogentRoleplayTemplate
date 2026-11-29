@@ -2550,9 +2550,9 @@ For a specified Skill/Vocation, a Character receives an adjustment to its level.
 
 **Level Adjustment:** The adjustment to the level of the Skills/Vocations.
 
-|           Name           |    Description    |  Duration  | Source | Affected Skills  | Level Adjustment |
-| :----------------------: | :---------------: | :--------: | :----: | :--------------: | :--------------: |
-| Lift Level +1 Adjustment | +1 to Lift level. | Indefinite | Innate | Lift, Perception |        +1        |
+|           Name           |    Description    |  Duration  | Source | Affected Skills | Level Adjustment |
+| :----------------------: | :---------------: | :--------: | :----: | :-------------: | :--------------: |
+| Lift Level +1 Adjustment | +1 to Lift level. | Indefinite | Innate |      Lift       |        +1        |
 
 ## Adjusted Skill Base Dice Effect
 
