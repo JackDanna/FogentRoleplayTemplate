@@ -121,21 +121,21 @@ One-handed Light Crossbow with Bodkin Light Bolt,"Crossbows balancing power and 
 Two-handed Light Crossbow with Bodkin Light Bolt,"Crossbows balancing power and reload time. ",Indefinite,Innate,Two-handed,Light Crossbow,"Bodkin Light Bolt, 1",-1,+1d6,3,"Far (Normal), Far (Disadvantage), Far (Super Disadvantage)",Steady,None,Pierce,Light Crossbow
 ,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,
-Two-handed Heavy Crossbow with Barbed Heavy Bolt,Crossbows designed for maximum power disregarding reload time.,Indefinite,Innate,Two-handed,Heavy Crossbow,"Barbed Heavy Bolt, 1",+1,+2d6,2,"Long (Normal), Long (Disadvantage), Long (Super Disadvantage)",Extremely Slow,None,Pierce,Heavy Crossbow
+Two-handed Heavy Crossbow with Barbed Heavy Bolt,Crossbows designed for maximum power disregarding reload time.,Indefinite,Innate,Two-handed,Heavy Crossbow,"Barbed Heavy Bolt, 1",+1,+2d6,2,"Long (Normal), Long (Disadvantage), Long (Super Disadvantage)",Extremely Slow,None,"Pierce, Bleed",Heavy Crossbow
 ,,,,,,,,,,,,,,
 Two-handed Heavy Crossbow with Broadhead Heavy Bolt,Crossbows designed for maximum power disregarding reload time.,Indefinite,Innate,Two-handed,Heavy Crossbow,"Broadhead Heavy Bolt, 1",+0,+2d6,3,"Long (Normal), Long (Disadvantage), Long (Super Disadvantage)",Extremely Slow,None,Pierce,Heavy Crossbow
 ,,,,,,,,,,,,,,
 Two-handed Heavy Crossbow with Bodkin Heavy Bolt,Crossbows designed for maximum power disregarding reload time.,Indefinite,Innate,Two-handed,Heavy Crossbow,"Bodkin Heavy Bolt, 1",-1,+2d6,4,"Long (Normal), Long (Disadvantage), Long (Super Disadvantage)",Extremely Slow,None,Pierce,Heavy Crossbow
 ,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,
-Two-handed Light Bow with Barbed Light Arrow,Bows favoring easier drawing versus power.,Indefinite,Innate,Two-handed,Light Bow,"Barbed Light Arrow, 1",+1,+1d6,0,"Far (Normal), Far (Disadvantage), Far (Super Disadvantage)",Swift,None,Pierce,Light Bow
+Two-handed Light Bow with Barbed Light Arrow,Bows favoring easier drawing versus power.,Indefinite,Innate,Two-handed,Light Bow,"Barbed Light Arrow, 1",+1,+1d6,0,"Far (Normal), Far (Disadvantage), Far (Super Disadvantage)",Swift,None,"Pierce, Bleed",Light Bow
 ,,,,,,,,,,,,,,
 Two-handed Light Bow with Broadhead Light Arrow,Bows favoring easier drawing versus power.,Indefinite,Innate,Two-handed,Light Bow,"Broadhead Light Arrow, 1",+0,+1d6,1,"Far (Normal), Far (Disadvantage), Far (Super Disadvantage)",Swift,None,Pierce,Light Bow
 ,,,,,,,,,,,,,,
 Two-handed Light Bow with Bodkin Light Arrow,Bows favoring easier drawing versus power.,Indefinite,Innate,Two-handed,Light Bow,"Bodkin Light Arrow, 1",-1,+1d6,2,"Far (Normal), Far (Disadvantage), Far (Super Disadvantage)",Swift,None,Pierce,Light Bow
 ,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,
-Two-handed Heavy Bow with Barbed Heavy Arrow,Bows favoring power over easier drawing. Requires a minimum of 1 STR to draw.,Indefinite,Innate,Two-handed,Heavy Bow,"Barbed Heavy Arrow, 1",+1,+2d6,2,"Sharpshooter (Normal), Sharpshooter (Disadvantage), Sharpshooter (Super Disadvantage)",Quick,None,Pierce,Heavy Bow
+Two-handed Heavy Bow with Barbed Heavy Arrow,Bows favoring power over easier drawing. Requires a minimum of 1 STR to draw.,Indefinite,Innate,Two-handed,Heavy Bow,"Barbed Heavy Arrow, 1",+1,+2d6,2,"Sharpshooter (Normal), Sharpshooter (Disadvantage), Sharpshooter (Super Disadvantage)",Quick,None,"Pierce, Bleed",Heavy Bow
 ,,,,,,,,,,,,,,
 Two-handed Heavy Bow with Broadhead Heavy Arrow,Bows favoring power over easier drawing. Requires a minimum of 1 STR to draw.,Indefinite,Innate,Two-handed,Heavy Bow,"Broadhead Heavy Arrow, 1",+0,+2d6,3,"Sharpshooter (Normal), Sharpshooter (Disadvantage), Sharpshooter (Super Disadvantage)",Quick,None,Pierce,Heavy Bow
 ,,,,,,,,,,,,,,
