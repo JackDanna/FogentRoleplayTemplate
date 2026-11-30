@@ -731,7 +731,7 @@ A masterfully crafted golden sword hilt, that appears to be damaged from a treme
 Sword of Luc Lightbringer. The hilt acts as a Miracles focus, allowing for devastating radiant attack. Luc has had this sword his entire life, a mysterious gift from when he was too young to remember. In many ways, this sword and Luc are one in the same. Elegant, bright, and extremely dangerous. Luc has spent his entire entire life learning the abilities of this artifact, though even he does not fully understand the weapon…
 
 This sword was used in the execution of Helena by Uhtred Storm at Luc's order, though it was only used to subdue her and did not deal the final blow."
-Guardian Shield,1,"Shield, Phy. Def. 2.00, Retractable Shield",8,7 sc,"A medium shield capable of retracting into a small wrist item. This type of retractable shield is common across Terra, surviving as an easy means to always have a shield at one's disposal."
+Guardian Shield,1,"Medium Shield, Retractable Shield",8,7 sc,"A medium shield capable of retracting into a small wrist item. This type of retractable shield is common across Terra, surviving as an easy means to always have a shield at one's disposal."
 Sharp Cap,1,"One-handed Slash Close Melee -1, Dual-wielded Slash Close Melee -1",0.5,2 sc,
 Amulet Of Reflection,1,Apparel Storage,0.2,?,"""By failing to prepare, you are preparing to fail"" - Serana Reddington
 
@@ -816,4 +816,4 @@ Viridian Medallion Talisman +2,1,Greatly Enhanced Endurance,0.2,?,A medallion wi
 ,,,,,
 ,,,,,
 Cracked Brightstone Ring,1,,0,?,
-Dragonguard,1,"Body Armor, Phy. Def. 2.01, Dragon Threat Sense, Dragon Breath Resistance",23,603.24 sc,"This breastplate has a dragon motif etched into its design. Created for a dragon fighting hero of Reddland, who's name has been lost to time. This armor provides good protection for the wearer's vital organs."
+Dragonguard,1,"Plate Body Defense, Dragon Threat Sense, Dragon Breath Resistance",23,603.24 sc,"This breastplate has a dragon motif etched into its design. Created for a dragon fighting hero of Reddland, who's name has been lost to time. This armor provides good protection for the wearer's vital organs."
