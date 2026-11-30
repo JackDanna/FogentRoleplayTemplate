@@ -282,7 +282,7 @@ Represents a character's innate reflexes, reaction speed, nervous system, fine m
 
 | Attribute Level |                      Example                      |
 | :-------------: | :-----------------------------------------------: |
-|       -2        |                    A tortoise                     |
+|       -2        |                    A tortoise                     |
 |       -1        |                  A slow old man                   |
 |        0        |                 An average human                  |
 |        1        | Professional thief, parkourist, or circus acrobat |
@@ -323,8 +323,8 @@ Represents a character's innate personal magnetism, persuasiveness, appearance, 
 |        0        |                         An average human                          |
 |        1        |  Influential leader or captivating performer (e.g., Cult Leader)  |
 |        2        |    Nation-swaying icon or legendary diplomat (e.g., Cleopatra)    |
-|        3        |    Supernatural allure or universally enchanting (e.g., Siren)    |
-|        4        |  Demigod tier manipulator or reality-bending charm (e.g., Loki)   |
+|        3        |    Supernatural allure or universally enchanting (e.g., Siren)    |
+|        4        |  Demigod tier manipulator or reality-bending charm (e.g., Loki)   |
 |        5        | Divine-level influence or irresistible presence (e.g., Aphrodite) |
 
 * A character with positive CHA is more capable of leveraging their force of personality within social situations. For each level above 0 in CHA, a character can give themselves Advantage once per day on a social skill check that has CHA as one of its governing attributes.
@@ -518,12 +518,12 @@ When determining what a Vocational Skill's Governing Attributes would be, it is 
 
 | Vocation |                                                           Vocational Skills Examples                                                           |                  Governing Attributes for Vocation Skills Example                   |
 | :------: | :--------------------------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------: |
-| Warrior  |                         Medium Melee (Athletics, Perception, Logic), Battlefield Tactics Knowledge (Logic, Knowledge)                          |          Medium Melee (STR, RFX, INT), Battlefield Tactics Knowledge (INT)          |
+| Warrior  |                         Medium Melee (Athletics, Perception, Logic), Battlefield Tactics Knowledge (Logic, Knowledge)                          |          Medium Melee (STR, RFX, INT), Battlefield Tactics Knowledge (INT)          |
 |  Ranger  |                                         Barter (Knowledge, Persuasion), Survival Knowledge (Knowledge)                                         |                     Barter (INT, CHA), Survival Knowledge (INT)                     |
 |  Wizard  |                                                          Arcane Knowledge (Knowledge)                                                          |                               Arcane Knowledge (INT)                                |
-|  Rogue   | Lockpicking (Dexterity, Knowledge), Pickpocketing (Stealth, Dexterity, Knowledge, Logic, Deception), Infiltration Knowledge (Logic, Knowledge) | Lockpicking (RFX, INT), Pickpocketing (RFX, INT, CHA), Infiltration Knowledge (INT) |
-|  Smith   |                                                   Smithing (Endurance, Dexterity, Knowledge)                                                   |                              Smithing (STR, RFX, INT)                               |
-| Merchant |                                                         Barter (Knowledge, Persuasion)                                                         |                                  Barter (INT, CHA)                                  |
+|  Rogue   | Lockpicking (Dexterity, Knowledge), Pickpocketing (Stealth, Dexterity, Knowledge, Logic, Deception), Infiltration Knowledge (Logic, Knowledge) | Lockpicking (RFX, INT), Pickpocketing (RFX, INT, CHA), Infiltration Knowledge (INT) |
+|  Smith   |                                                   Smithing (Endurance, Dexterity, Knowledge)                                                   |                              Smithing (STR, RFX, INT)                               |
+| Merchant |                                                         Barter (Knowledge, Persuasion)                                                         |                                  Barter (INT, CHA)                                  |
 
 ### Example of creating a Vocation
 
