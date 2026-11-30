@@ -3004,7 +3004,6 @@ If an injury is not fully negated by the defender's armor, then all pieces of ar
 
 |    Name     | Level | Base Dice  | Durability Max |
 | :---------: | :---: | :--------: | :------------: |
-|  Destroyed  |  -4   |    0d6     |       0        |
 |   Broken    |  -3   |    3d4     |       3        |
 |   Damaged   |  -2   |  1d6, 2d4  |       6        |
 |   Shoddy    |  -1   |  2d6, 1d4  |       9        |
