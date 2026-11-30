@@ -170,7 +170,7 @@ Link to Cogent Roleplay Website: [https://cogentroleplay.com/](https://cogentrol
       - [Melee Weapon Combat Skill Transfer](#melee-weapon-combat-skill-transfer)
       - [Bow/Crossbow Weapon Skill Transfer](#bowcrossbow-weapon-skill-transfer)
       - [Guns](#guns)
-      - [Respecing Combat Skills](#respecing-combat-skills)
+      - [Respeccing Combat Skills](#respeccing-combat-skills)
 - [Variant Rule](#variant-rule)
     - [Rounding Range to work on battle map](#rounding-range-to-work-on-battle-map)
     - [5 Summed injury dice causes Incapacitated](#5-summed-injury-dice-causes-incapacitated)
@@ -2705,7 +2705,7 @@ Disabling characteristics represent the flaws a character has. This is an essent
 
 Tier Of Play represents how large the stakes are for a game/campaign as well as how powerful/competent the player characters are.
 
-**Level:** Used to represent milestones a character has crossed correlating to an increase in skill, ability, competence, etc... The Narrator can reward the Player Characters with an increase in their Level when they accomplish a milestone of their choosing. Things like finishing a certain amount of real world sessions, completing a quest, defeating a powerful foe, etc... are all valid metrics for the Narrator to use.
+**Level:** Used to represent milestones a character has crossed correlating to an increase in skill, ability, competence, etc... The Narrator can reward the Player Characters with an increase in their Level when they accomplish a milestone of their choosing. Things like finishing a certain number of real-world sessions, completing a quest, defeating a powerful foe, etc... are all valid metrics for the Narrator to use.
 
 **Attribute Points:** The total points spent on increasing the levels of a character's Attributes.
 
@@ -2715,7 +2715,7 @@ Tier Of Play represents how large the stakes are for a game/campaign as well as 
 
 #### Novice Tier
 
-Represent a group with practically no experience.
+Represents a group with practically no experience.
 
 | Level | Attribute Points | Skill Points | Vocation/Skill Level Cap |          Rewards Gained           |
 | :---: | :--------------: | :----------: | :----------------------: | :-------------------------------: |
@@ -2728,7 +2728,7 @@ Represent a group with practically no experience.
 
 #### Apprentice Tier
 
-Represent a group of mostly wide eyed/unexperienced characters setting out on their first true adventure.
+Represents a group of mostly wide-eyed/inexperienced characters setting out on their first true adventure.
 
 | Level | Attribute Points | Skill Points | Vocation/Skill Level Cap |                    Rewards Gained                     |
 | :---: | :--------------: | :----------: | :----------------------: | :---------------------------------------------------: |
@@ -2754,7 +2754,7 @@ Represents a group of adept characters who have already made a name for themselv
 
 #### Expert Tier
 
-Represents a group of veteran characters who made a name for themselves in their larger region.
+Represents a group of veteran characters who have made a name for themselves in their larger region.
 
 | Level | Attribute Points | Skill Points | Vocation/Skill Level Cap |                    Rewards Gained                     |
 | :---: | :--------------: | :----------: | :----------------------: | :---------------------------------------------------: |
@@ -2767,7 +2767,7 @@ Represents a group of veteran characters who made a name for themselves in their
 
 #### Master Tier
 
-Represents a group of characters known between countries that are regarded for their mastery of their respective strengths.
+Represents a group of characters known across countries who are regarded for their mastery of their respective strengths.
 
 | Level | Attribute Points | Skill Points | Vocation/Skill Level Cap |                    Rewards Gained                     |
 | :---: | :--------------: | :----------: | :----------------------: | :---------------------------------------------------: |
@@ -2780,7 +2780,7 @@ Represents a group of characters known between countries that are regarded for t
 
 #### Legendary Tier
 
-Represented by a group of legendary characters who have made their mark on history.
+Represents a group of legendary characters who have made their mark on history.
 
 | Level | Attribute Points | Skill Points | Vocation/Skill Level Cap |   Rewards Gained   |
 | :---: | :--------------: | :----------: | :----------------------: | :----------------: |
@@ -2793,19 +2793,19 @@ Represented by a group of legendary characters who have made their mark on histo
 
 ## Player Character Creation
 
-For first time Narrators/Players it can feel daunting to build a Player Character. Fear not, as you likely already have all the knowledge you need from the movies, shows, books, and other media you have watched through your life. In general, it is a good idea to keep all the Player Characters within a campaign/one-shot the same Tier Of Play Level to keep things balanced.
+For first-time Narrators/Players it can feel daunting to build a Player Character. Fear not, as you likely already have all the knowledge you need from the movies, shows, books, and other media you have watched throughout your life. In general, it is a good idea to keep all the Player Characters within a campaign/one-shot the same Tier Of Play Level to keep things balanced.
 
 ### Step 0: Understand the Setting
 
-It is imperative to have rough understanding of the setting/world the Player Character is going to be inhabiting. By no means do you need to be a lore expert, but you should have a rough idea of the major themes, technology level, and bedrock information for a resident of that world. It is the Narrators job to ensure this information is relayed so that everyone is on the same page.
+It is imperative to have a rough understanding of the setting/world the Player Character is going to be inhabiting. By no means do you need to be a lore expert, but you should have a rough idea of the major themes, technology level, and bedrock information for a resident of that world. It is the Narrator's job to ensure this information is relayed so that everyone is on the same page.
 
 ### Step 1: Understand what Tier Of Play you're playing
 
-A Tier Of Play narratively describes the stakes of the campaign/one-shot as well as how powerful/competent a Player Character is expected to be. This balances the Players against each other and the challenges the Narrator has envisioned. The Narrator should let the Players know the Tier Of Play Level their Player Characters will start at for the campaign/one-shot. Players should factor this into their Player Character as it would be silly to have a backstory paint them as a world conquering threat only to have them start as a novice adventurer stat wise.
+A Tier Of Play narratively describes the stakes of the campaign/one-shot as well as how powerful/competent a Player Character is expected to be. This balances the Players against each other and the challenges the Narrator has envisioned. The Narrator should let the Players know the Tier Of Play Level their Player Characters will start at for the campaign/one-shot. Players should factor this into their Player Character as it would be silly to have a backstory paint them as a world-conquering threat only to have them start as a novice adventurer stat-wise.
 
 ### Step 2: Start with an archetype
 
-Picking an archetype is an excellent starting point for a Player Character. Choosing an archetype isn't meant to be rigid but is meant to serve as a jumping off point. These archetypes can of course depend on the setting you are playing in, though you'd be surprised how much a wizard in a fantasy setting is narratively similar to a mad scientist in a science fiction setting.
+Picking an archetype is an excellent starting point for a Player Character. Choosing an archetype isn't meant to be rigid but is meant to serve as a jumping-off point. These archetypes can of course depend on the setting you are playing in, though you'd be surprised how much a wizard in a fantasy setting is narratively similar to a mad scientist in a science fiction setting.
 
 What follows is a non-exhaustive list of some common archetypes found in fantasy.
 
@@ -2859,7 +2859,7 @@ Here are some important questions to ask about your character:
 - Does your race have innate abilities like magic?
 - What strengths do you have?
 - What flaws do you have?
-- What is their appearance (hair color, eye color, skin color, height, weight, body type)? Finding some character art or generating some ai art is very useful for this step.
+- What is their appearance (hair color, eye color, skin color, height, weight, body type)? Finding some character art or generating some AI art is very useful for this step.
 - What is their disposition (i.e. how do they act most of the time)?
 - What are their beliefs/morality?
 - What are their goals/aspirations?
@@ -2871,25 +2871,25 @@ Here are some important questions to ask about your character:
 
 Depending on the Tier Of Play Level the Narrator starts the Player Character off at, follow the "Rewards Gained" step by step until the desired Level is reached to build the Player Character. This means whenever building a Player Character, start with the lowest Tier Of Play Level and work your way up.
 
-If the Player already picked an archetype for their Player Character, they've probably already have a good idea of a Vocation they should take. For instance, if they wanted to play a Rogue archetype, then their Vocation could just be Rogue.
+If the Player already picked an archetype for their Player Character, they probably already have a good idea of a Vocation they should take. For instance, if they wanted to play a Rogue archetype, then their Vocation could just be Rogue.
 
-Attributes represent the innate characteristics of your character. They have one of the largest impacts on a character so Players should choose wisely. Most often Players should choose attributes that make sense given their Vocation. Strength for Barbarian, Reflex for Rogue, Intelligence for Wizard, Charisma for Bards, etc...
+Attributes represent the innate characteristics of your character. They have one of the largest impacts on a character so Players should choose wisely. Most often Players should choose attributes that make sense given their Vocation. Strength for Barbarians, Reflex for Rogues, Intelligence for Wizards, Charisma for Bards, etc...
 
 Each Skill Point can be used to increase one Core Skill, Vocation, or Combat Vocational Skill level by 1. Combat Vocational Skills are skills that are used for making Combat Rolls, including all Weapon Combat Vocational Skills and Magic Combat Vocational Skills.
 
-A Non-Combat Vocational Skill's level is inherited from Vocation's level.
+A Non-Combat Vocational Skill's level is inherited from the Vocation's level.
 
 ### Step 5: Choose Disabling Characteristics
 
-Disabling Characteristics represent flaws your character has. This is an essential part of every character as everyone needs a shortcoming to overcome or temptation to fall to. It should be noted that Disabling Characteristics can be remedied through narrative with the Narrators approval.
+Disabling Characteristics represent flaws your character has. This is an essential part of every character as everyone needs a shortcoming to overcome or a temptation to fall to. It should be noted that Disabling Characteristics can be remedied through narrative with the Narrator's approval.
 
-At character creation with the Narrators approval, Player Characters that take Disabling Characteristics that makes a Core Skill Incompetent (level -1), an additional Skill Point is gained.
+At character creation, with the Narrator's approval, Player Characters gain an additional Skill Point for each Disabling Characteristic they take that makes a Core Skill Incompetent (level -1).
 
-At character creation with the Narrators approval, Players Characters that take a Disabling Characteristic that makes an Attribute's level -1, an additional Attribute Point is gained.
+At character creation, with the Narrator's approval, Player Characters gain an additional Attribute Point for each Disabling Characteristic they take that makes an Attribute's level -1.
 
 ### Step 6: Determine your starting equipment
 
-If the Setting has a pre-built economy system, based on your characters backstory the Narrator will assign your socioeconomic status. Then you choose whether to roll for your wealth or take the average.
+If the Setting has a pre-built economy system, based on your character's backstory the Narrator will assign your socioeconomic status. Then you choose whether to roll for your wealth or take the average.
 
 If the setting doesn't have a pre-built economy system, then the players and Narrator can work together to figure out what equipment your character might have based on their backstory and Tier Of Play.
 
@@ -2897,11 +2897,11 @@ If the setting doesn't have a pre-built economy system, then the players and Nar
 
 A Weapon Combat Vocational Skill covers the use of a group of similar weapons. For instance, the "Medium Melee" Weapon Combat Vocational Skill covers the use of all Medium Melee weapons.
 
-All Weapon Combat Vocational Skills have the governing attributes of STR, RFX, and INT. This is to reflect that the stronger, faster, and smarter a character is, the more lethal they are in combat regardless of the weapon. A STR character hits harder, is tougher, and is more conditioned for combat. A RFX character hits faster and is harder to pin down. An INT character hits smarter and uses tactics. It is the Player/Narrator job to flavor their attacks to reflect how they are leveraging their innate attributes as they fight.
+All Weapon Combat Vocational Skills have the governing attributes of STR, RFX, and INT. This is to reflect that the stronger, faster, and smarter a character is, the more lethal they are in combat regardless of the weapon. A high-STR character hits harder, is tougher, and is more conditioned for combat. A high-RFX character hits faster and is harder to pin down. A high-INT character hits smarter and uses tactics. It is the Player's/Narrator's job to flavor their attacks to reflect how they are leveraging their innate attributes as they fight.
 
 ### Weapon Combat Skill Transfer
 
-There is obviously overlap certain Weapon Combat Vocational Skills. For melee Weapon Combat Vocational Skills, weapon reach, footwork, and the biomechanics of swinging a weapon have some overlap. For ranged Weapon Combat Skills, having a proper stance, judging the distance, leading your targets, aiming and releasing the projectile smoothly are examples of the overlap. Narrators should allow a character to gain Weapon Combat Vocational Skills, though of a lesser level, in similar Weapon Combat Vocational Skills in regards to size and function. This not only allows characters to experiment with new weapons but also makes narrative sense.
+There is obviously overlap between certain Weapon Combat Vocational Skills. For melee Weapon Combat Vocational Skills, weapon reach, footwork, and the biomechanics of swinging a weapon have some overlap. For ranged Weapon Combat Skills, having a proper stance, judging the distance, leading your targets, aiming, and releasing the projectile smoothly are examples of the overlap. Narrators should allow a character to gain Weapon Combat Vocational Skills, though of a lesser level, in similar Weapon Combat Vocational Skills with regard to size and function. This not only allows characters to experiment with new weapons but also makes narrative sense.
 
 Starting with the weapon skill your character currently possesses, each horizontal (right and left on the table) or vertical (up and down on the table) jump is -1 reduction to the skill you've moved to. When moving horizontally within a Size type, you may loop around the other side of the table as if it were right beside it. You cannot go below 0 on a Weapon Combat Vocational Skill for either melee or ranged weapons via the table below.
 
@@ -2930,9 +2930,9 @@ Starting with the weapon skill your character currently possesses, each horizont
 | Medium Guns |
 | Heavy Guns  |
 
-#### Respecing Combat Skills
+#### Respeccing Combat Skills
 
-Since certain weapon sizes provide more combat skill transfer than others, it is intended for the Narrator to allow rebalancing skill point investments as to not waste skill levels as long as all previously known skills maintain their skill level.
+Since certain weapon sizes provide more combat skill transfer than others, it is intended for the Narrator to allow rebalancing skill point investments so as not to waste skill levels as long as all previously known skills maintain their skill level.
 
 For example, a character has just been given 1 skill point to spend and has a level 3 in Close Melee. They wish to invest their skill point into the Medium Melee skill to try a new magic sword they found. Since they have a 3 in Close Melee already, by the Weapon Combat Skill Transfer rules they have a level 2 in Medium Melee. If they were to invest their skill point into Medium Melee to bring it to level 3, they would technically be wasting skill points. Had they invested their 3 Close Melee skill points into Medium Melee from the start, then with the unspent skill point they'd have a level 4 in Medium Melee, which would also give them a level 3 in Close Melee. Instead of wasting skill points, they can take the 3 skill points from Close Melee and the 1 unspent skill point and spend them on bringing Medium Melee to level 4. Since having a level 4 in Medium Melee gives a level 3 in Close Melee, nothing has changed in Close Melee.
 
@@ -2942,15 +2942,15 @@ These are optional rules that aren't required and are up to the Narrator if they
 
 ### Rounding Range to work on battle map
 
-*When using a Range on a battlemap, if any of the components of the Range have a decimal remainder, round down to the nearest multiple of 5 ft.
+When using a Range on a battle map, if any of the components of the Range have a decimal remainder, round down to the nearest multiple of 5 ft.
 
 ### 5 Summed injury dice causes Incapacitated
 
-A character is rendered Physically Incapacitated once they've taken a summed 5 or above injury dice.
+A character is rendered Physically Incapacitated once their injuries sum to 5 or more penalty dice.
 
 ### Skill Specialty
 
-Once a skill's Dice Pool is equal to or greater than 8 dice you are considered a specialist in that skill. If you are a specialist for a skill, when asked to make a check utilizing that skill with a Challenge Level of 3 or less, you automatically pass if all of the following are true.
+Once a skill's Dice Pool is equal to or greater than 8 dice you are considered a specialist in that skill. If you are a specialist for a skill, when asked to make a check utilizing that skill with a Challenge Level of 3 or less, you automatically pass if all of the following are true:
 
 - You are not under duress (No time pressure, no outside influences or aggression such as combat.)
 - The check is not contested.
@@ -2968,27 +2968,27 @@ Howdy all, this is Javk Wick. Here are some house rules for character creation t
 
 Unless the Narrator is running an evil campaign, player characters can't start as evil.
 
-Reason being, the majority of players won't be evil characters. Early on, as at this point there is minimal connection between a party of characters, the majority good portion of the party will either boot out or kill the evil character for one of their evil deeds. With new players this will undoubtedly cause some real world friction and the now narratively dead player will have to make a whole new character mid campaign.
+The reason is that the majority of players won't be evil characters. Early on, as at this point there is minimal connection between a party of characters, the majority good portion of the party will either boot out or kill the evil character for one of their evil deeds. With new players this will undoubtedly cause some real-world friction and the now narratively dead player will have to make a whole new character mid-campaign.
 
-However, notice how I said "Player Characters can't start evil" and not "No evil Player Characters". The reality is, that it is awesome for the narrative when player characters have a tight knit group, and one of the characters turns to the dark side for in their mind compelling reasons. Since all the player characters have history with one another, they are more likely to not boot or kill the now evil character, and instead try to bring them back to the light. This inevitably becomes the heart of the story, and is extremely gripping. Anakin Skywalker is the best example of this effect in narrative, as we are able to watch his downfall.
+However, notice how I said "Player Characters can't start evil" and not "No evil Player Characters". The reality is that it is awesome for the narrative when player characters have a tight-knit group, and one of the characters turns to the dark side for reasons that are compelling in their mind. Since all the player characters have history with one another, they are more likely to not boot or kill the now evil character, and instead try to bring them back to the light. This inevitably becomes the heart of the story, and is extremely gripping. Anakin Skywalker is the best example of this effect in narrative, as we are able to watch his downfall.
 
 #### No joke Player Characters
 
 Unless the Narrator is running a goofy/silly campaign, no joke player characters.
 
-You can easily spot a joke character when they are completely clashing with the themes and world setting that the Narrator has chosen for the campaign. For example, it would be completely out of place to have a character that is essentially Spongebob in a gritty dark fantasy setting. These characters end up ruining the immersion of other players and make it difficult for the Narrator to get across the world he/she has envisioned.
+You can easily spot a joke character when they are completely clashing with the themes and world setting that the Narrator has chosen for the campaign. For example, it would be completely out of place to have a character that is essentially SpongeBob in a gritty dark fantasy setting. These characters end up ruining the immersion of other players and make it difficult for the Narrator to get across the world they have envisioned.
 
 #### No loner Player Characters
 
 No loner/antisocial characters that constantly split the group and never interact with the other player characters.
 
-The player characters are the main characters and main characters interact with one another. They should also probably like the other characters or at least have a reason why they have to work together. Table top roleplay games are at their core about spending quality time with your friends. If a player wants to have the loner experience, they can go play Skyrim or something.
+The player characters are the main characters and main characters interact with one another. They should also probably like the other characters or at least have a reason why they have to work together. Tabletop roleplay games are at their core about spending quality time with your friends. If a player wants to have the loner experience, they can go play Skyrim or something.
 
 ### Item Durability
 
-This is an optional rule for settings where the durability of one's equipment has narrative significance. Using item durability is a great way to increase immersion (such as having to go to a blacksmith or learn to repair their gear) and challenge your players. However, for players who want a more casual experience, item durability can be disregarded.
+This is an optional rule for settings where the durability of one's equipment has narrative significance. Using item durability is a great way to increase immersion (such as having to go to a blacksmith or learn to repair your gear) and challenge your players. However, for players who want a more casual experience, item durability can be disregarded.
 
-With these rules, all weapons, armor, and spellcasting focuses now have durability. Whatever the Base Dice associated with that item determines how much durability it has. When an item's durability falls, each time your item's durability falls to the lower tier's max durability, that lower tier's base dice are used instead. For instance, if a character had a "Legendary" Base Dice sword with only 23 durability remaining they would be rolling the "Superior" Base Dice or "1d10, 2d8". An item whose durability reaches 0 is destroyed and can no longer be used.
+With these rules, all weapons, armor, and spellcasting focuses now have durability. The Base Dice associated with an item determine how much durability it has. Each time an item's durability falls to the lower tier's max durability, that lower tier's base dice are used instead. For instance, if a character had a "Legendary" Base Dice sword with only 23 durability remaining they would be rolling the "Superior" Base Dice or "1d10, 2d8". An item whose durability reaches 0 is destroyed and can no longer be used.
 
 A weapon's Durability decreases by 1 whenever a weapon is used to attempt to inflict an injury level.
 
