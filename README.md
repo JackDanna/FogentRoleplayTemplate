@@ -413,8 +413,8 @@ Vocations represent a character's job, class, or life path. A Player should chec
 
 |   Name   | Governing Attributes |                                                                                                                                     Vocational Skills                                                                                                                                      |                                  Description                                  |
 | :------: | :------------------: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------: |
-| Warrior  |    STR, RFX, INT     |                                                    Hand Crossbow, Light Crossbow, Heavy Crossbow, Light Bow, Heavy Bow, Exotic Ranged, Close Melee, Medium Melee, Large Melee, Reach Melee, Exotic Melee, Battlefield Tactics Knowledge                                                    |            A battle-hardened fighter who excels in martial combat.            |
-|  Ranger  |    STR, RFX, INT     |                                                    Hand Crossbow, Light Crossbow, Heavy Crossbow, Light Bow, Heavy Bow, Exotic Ranged, Close Melee, Medium Melee, Large Melee, Reach Melee, Exotic Melee, Tracking, Survival Knowledge                                                     |          A skilled hunter and tracker who thrives in the wilderness.          |
+| Warrior  |    STR, RFX, INT     |                                                Hand Crossbow, Light Crossbow, Heavy Crossbow, Light Bow, Heavy Bow, Exotic Ranged, Close Melee, Medium Melee, Large Melee, Reach Melee, Exotic Melee, Battlefield Tactics Knowledge, Riding                                                |            A battle-hardened fighter who excels in martial combat.            |
+|  Ranger  |    STR, RFX, INT     |                                                Hand Crossbow, Light Crossbow, Heavy Crossbow, Light Bow, Heavy Bow, Exotic Ranged, Close Melee, Medium Melee, Large Melee, Reach Melee, Exotic Melee, Tracking, Survival Knowledge, Riding                                                 |          A skilled hunter and tracker who thrives in the wilderness.          |
 |  Rogue   |       RFX, INT       |                                         Hand Crossbow, Light Crossbow, Heavy Crossbow, Light Bow, Heavy Bow, Exotic Ranged, Close Melee, Medium Melee, Large Melee, Reach Melee, Exotic Melee, Lockpicking, Pickpocketing, Infiltration Knowledge                                          |            A cunning and agile specialist who thrives in shadows.             |
 |  Wizard  |       RFX, INT       | Body Magic, Fire Magic, Water Magic, Electricity Magic, Earth Magic, Air Magic, Cold Magic, Nature Magic, Poison Magic, Soul Magic, Light Magic, Shadow Magic, Mind Magic, Magnetic Magic, Sound Magic, Blood Magic, Acid Magic, Time Magic, Teleport Magic, Force Magic, Arcane Knowledge |            A scholar of the arcane arts, wielding powerful spells.            |
 |  Druid   |    RFX, INT, CHA     |                                       Shapeshifting Druidcraft, Fire Druidcraft, Water Druidcraft, Lightning Druidcraft, Earth Druidcraft, Air Druidcraft, Cold Druidcraft, Plant Druidcraft, Solar Druidcraft, Lunar Druidcraft, Thunder Druidcraft                                       | A mystical wielder of nature’s power, shaping the world through primal magic. |
@@ -477,6 +477,7 @@ A Vocational Skill is a Skill that falls under a Vocation. The Skill Level of a 
 |  Battlefield Tactics Knowledge  |         INT          |             Knowledge around the tactics and formations of troops.              |
 |            Tracking             |       RFX, INT       |                     Covers activities related to tracking.                      |
 |       Survival Knowledge        |         INT          |            Covers activities related to surviving in the wilderness.            |
+|             Riding              |       STR, RFX       |    Covers activities related to riding, controlling, and staying on a mount.    |
 |           Lockpicking           |       RFX, INT       |              The ability to bypass locks using tools and finesse.               |
 |          Pickpocketing          |    RFX, INT, CHA     |     The art of stealthily lifting items from a person without their notice.     |
 |     Infiltration Knowledge      |         INT          |       Expertise in planning and executing covert entry into secure areas.       |
@@ -1974,7 +1975,7 @@ For example, if a character has 30 feet of "Terrestrial" and 15 feet of "Climb C
 
 ### Mounted Movement Speed
 
-The rider's Dexterity dice pool size is used for the mount's Dexterity Movement Speed calculation. Additionally, when a mounted character or their mount takes an injury in combat, a Dexterity or Riding skill check equivalent to the injury level must be succeeded to stay on horseback, or else they are knocked off.
+The rider's Dexterity dice pool size is used for the mount's Dexterity Movement Speed calculation. Additionally, when a mounted character or their mount takes an injury in combat, a Dexterity or Riding check equal to the injury level must be passed to stay mounted, or else they are knocked off.
 
 ## Healing Effects
 

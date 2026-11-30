@@ -27,6 +27,7 @@ Heavy Guns,"STR, RFX, INT","Covers combat activities related using a Machine Gun
 Battlefield Tactics Knowledge,INT,Knowledge around the tactics and formations of troops.
 Tracking,"RFX, INT",Covers activities related to tracking.
 Survival Knowledge,INT,Covers activities related to surviving in the wilderness.
+Riding,"STR, RFX","Covers activities related to riding, controlling, and staying on a mount."
 Lockpicking,"RFX, INT",The ability to bypass locks using tools and finesse.
 Pickpocketing,"RFX, INT, CHA",The art of stealthily lifting items from a person without their notice.
 Infiltration Knowledge,INT,Expertise in planning and executing covert entry into secure areas.
