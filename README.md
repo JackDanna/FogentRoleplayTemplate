@@ -771,7 +771,7 @@ The final result of all of the Ranges would be "Long (Normal): 0 - 140 ft, Long 
 
 An Area Of Effect describes a 3D space. They can be used to describe any action that will cover a chunk of space, often used for certain attacks such as explosions.
 
-All Area Of Effects will have a point of origin from which they will emanate. This will vary based on the different shapes of the Area of Effects.
+All Area Of Effects will have a point of origin from which they will emanate. This will vary based on the different shapes of the Area Of Effects.
 
 If an Area Of Effect specifies "(Disadvantage)", "(Super Disadvantage)", "(Advantage)", or "(Super Advantage)" as part of its name then the Dice Pool that will be rolled for that action will gain the corresponding option from the "Advantage and Disadvantage" rules section.
 
@@ -781,7 +781,7 @@ For example, let's say we want to add gradations to how effective a modern hand 
 
 If Area Of Effects from an action overlap each other, then the most advantageous Area Of Effects can be used.
 
-Area Of Effects with a "... Per Dice" column can scale with the size of the Governing Skill Dice Pool. For example, this could be used for magic users to have the size of their Areas Of Effect scaling with their proficiency with their magic.
+Area Of Effects with a "... Per Dice" column can scale with the size of the Governing Skill Dice Pool. For example, this could be used for magic users to have the size of their Area Of Effects scaling with their proficiency with their magic.
 
 ### Box
 
@@ -809,7 +809,7 @@ Point of Origin: The center of the Sphere
 
 Point of Origin: A Cone point of origin will be the narrowest point of the cone, from which it will emanate.
 
-If a cone has an angle of 53.13 degrees, then the cone's width is equal to its length at any given point, which means the cone's area of effect is specified by its maximum length. For example, a cone spell with a range of 15 ft will extend up to 15 ft away from the point of origin, and at any point, its width matches its length.
+If a cone has an angle of 53.13 degrees, then the cone's width is equal to its length at any given point, which means the cone's Area Of Effect is specified by its maximum length. For example, a cone spell with a range of 15 ft will extend up to 15 ft away from the point of origin, and at any point, its width matches its length.
 
 |          Name           | Angle | Length Base | Length Per Dice |
 | :---------------------: | :---: | :---------: | :-------------: |
@@ -1607,7 +1607,7 @@ Cover: There are three degrees of cover. If a target is behind multiple sources 
 |                                       |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |            |                                      |
 |      Combat Modifier: Half Cover      |                                                                                                                     A target can benefit from cover only when an attack or other effect originates on the opposite side of the cover. A target has half cover if an obstacle blocks at least half of its body. The obstacle might be a low wall, a large piece of furniture, a narrow tree trunk, or a character, whether that creature is an enemy or a friend. Gains Minor Resistance to all damage types.                                                                                                                     | Indefinite |  Tree trunks, walls, barriers, etc.  |
 | Combat Modifier: Three-quarters Cover |                                                                                                                                               A target can benefit from cover only when an attack or other effect originates on the opposite side of the cover. A target has three-quarters cover if about three-quarters of it is covered by an obstacle. The obstacle might be a portcullis, an arrow slit, or a thick tree trunk. Gains Serious Resistance to all damage types.                                                                                                                                               | Indefinite |  Tree trunks, walls, barriers, etc.  |
-|      Combat Modifier: Full Cover      |                                                                                                                                           A target can benefit from cover only when an attack or other effect originates on the opposite side of the cover. A target with full cover can't be targeted directly by an attack, although some spells can reach such a target by including it in an area of effect. A target has full cover if it is completely concealed by an obstacle.                                                                                                                                           | Indefinite |  Tree trunks, walls, barriers, etc.  |
+|      Combat Modifier: Full Cover      |                                                                                                                                           A target can benefit from cover only when an attack or other effect originates on the opposite side of the cover. A target with full cover can't be targeted directly by an attack, although some spells can reach such a target by including it in an Area Of Effect. A target has full cover if it is completely concealed by an obstacle.                                                                                                                                           | Indefinite |  Tree trunks, walls, barriers, etc.  |
 
 ## Resistance Effects
 
