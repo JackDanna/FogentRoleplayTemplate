@@ -632,7 +632,7 @@ Smithing Stone Shard,1,,0.2,50 sc,
 Large Smithing Stone Shard,1,,1,100 sc,
 Smithing Stone Chunk,1,,5,250 sc,
 Smithing Stone Slab,1,,40,?,
-Leather Cuisses and Greaves of Speed,1,"Leg Armor, Phy. Def. 0.5, Minorly Enhanced Athletics",3,2 sc,
+Leather Cuisses and Greaves of Speed,1,"Leather Leg Defense, Minorly Enhanced Athletics",3,2 sc,
 Monkey Staff,1,"One-handed Bludgeon Close Melee +1, Dual-wielded Bludgeon Close Melee +1, One-handed Thrown Bludgeon Close Melee +1, Dual-wielded Thrown Bludgeon Close Melee +1, Resource Pool: Thrown Bludgeon Close Melee +1, One-handed Bludgeon Medium Melee +3, Two-handed Bludgeon Medium Melee +3, Dual-wielded Bludgeon Medium Melee +3, One-handed Bludgeon Large Melee +3, Two-handed Bludgeon Large Melee +3, One-handed Bludgeon Reach Melee +3, Two-handed Bludgeon Reach Melee +3, Extendable Weapon",4,?,"""Monkey see, Monkey do"" - Arinoth the Enlightened
 
 A staff from the Jungles of Leodelphia. This is all that remains of Arinoth the Enlightened's home."
@@ -651,7 +651,7 @@ Asher's Arms Arming Sword,1,"One-handed Pierce Medium Melee +1, Dual-wielded Pie
 Sirius’s Sword,1,"One-handed Pierce Medium Melee +2, Dual-wielded Pierce Medium Melee +2, One-handed Slash Medium Melee +2, Dual-wielded Slash Medium Melee +2",2,?,"Fine arming sword of Sirius Roseblood, first of his name. A fine sword, marked with the emblem of the dwindling House Roseblood on the crossguard.
 
 House Roseblood isn't as wealthy as it once was during the height of the witch queen's reign. As a result, they do not have the coin for the finest craftsmen for children’s swords, owing to the more modest nature of this sword."
-Staff of Defense,1,"One-handed Bludgeon Large Melee +3, Two-handed Bludgeon Large Melee +3, Spellcasting Focus, Defense Spells, Physical Defense 1.00",3,?,
+Staff of Defense,1,"One-handed Bludgeon Large Melee +3, Two-handed Bludgeon Large Melee +3, Spellcasting Focus, Defense Spells, Warding Defense",3,?,
 Hew,1,"One-handed Hew Medium Melee +3, Two-handed Hew Medium Melee +3, Dual-wielded Hew Medium Melee +3, Splinter",4,?,"""When you chop wood, splinters fly.""  - Anonymous
 
 An unassuming double bladed, rusty, yet excellently crafted battleaxe both as versatile at chopping wood as chopping skulls.
