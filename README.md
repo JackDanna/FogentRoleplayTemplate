@@ -2568,7 +2568,7 @@ Adjusts the tier of the base dice of a specified Skills'/Vocations' Dice Pools.
 
 ## Narrative Effect
 
-A Narrative Effect is a purely text based effect. It simply describes what it does and how it impacts the Narrative.
+A Narrative Effect is a purely text-based effect. It simply describes what it does and how it impacts the Narrative.
 
 #### Language
 
@@ -2589,9 +2589,9 @@ The ability of a character to sense is crucial for various tasks. These tasks in
 
 |            Name            |                                                                                                                                                                                                                                            Description                                                                                                                                                                                                                                             |  Duration   |    Source     |
 | :------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :---------: | :-----------: |
-|    Sense: Keen Hearing     |                                                                                                                                                                                                                           Advantage on hearing based Perception checks.                                                                                                                                                                                                                            | Indefinite  |    Innate     |
-|     Sense: Keen Smell      |                                                                                                                                                                                                                            Advantage on smell based Perception checks.                                                                                                                                                                                                                             | Indefinite  |    Innate     |
-|     Sense: Keen Sight      |                                                                                                                                                                                                                            Advantage on sight based Perception checks.                                                                                                                                                                                                                             | Indefinite  |    Innate     |
+|    Sense: Keen Hearing     |                                                                                                                                                                                                                           Advantage on hearing-based Perception checks.                                                                                                                                                                                                                            | Indefinite  |    Innate     |
+|     Sense: Keen Smell      |                                                                                                                                                                                                                            Advantage on smell-based Perception checks.                                                                                                                                                                                                                             | Indefinite  |    Innate     |
+|     Sense: Keen Sight      |                                                                                                                                                                                                                            Advantage on sight-based Perception checks.                                                                                                                                                                                                                             | Indefinite  |    Innate     |
 |                            |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |             |               |
 |     Sense: Darkvision      | A special ability that many creatures in fantasy realms, particularly those that live underground, possess. This ability allows a creature to see in dim light as if it were bright light, and see in darkness as if it were dim light up to a certain distance. However, the trade-off is that they can't distinguish colors in the dark, only different shades of gray. Within 60 feet, sees dim light as if it were bright light and darkness as if it were dim light, though devoid of color.  | Indefinite  |    Innate     |
 | Sense: Enhanced Darkvision | A special ability that many creatures in fantasy realms, particularly those that live underground, possess. This ability allows a creature to see in dim light as if it were bright light, and see in darkness as if it were dim light up to a certain distance. However, the trade-off is that they can't distinguish colors in the dark, only different shades of gray. Within 120 feet, sees dim light as if it were bright light and darkness as if it were dim light, though devoid of color. | Indefinite  |    Innate     |
@@ -2634,7 +2634,7 @@ A character takes up a certain amount of space on the battle map.
 
 ## Disabling Characteristic Effects
 
-Disabling characteristics represent the flaws a character has. This is an essential part of every great character as everyone needs a shortcoming to overcome or a temptation to fall to. It should be noted that disabling characteristics can be remedied through narrative with the Narrator's approval. If Disabling Characteristics are gained mid-campaign, it should make intuitive sense for that character. Maybe they picked up an addiction, got their heart broken, have a new fear of a monster they've recently faced or are suffering the long-lasting impact of a serious injury they took. Regardless this should be a negotiation between the player and Narrator.
+Disabling characteristics represent the flaws a character has. This is an essential part of every great character as everyone needs a shortcoming to overcome or a temptation to fall to. It should be noted that disabling characteristics can be remedied through narrative with the Narrator's approval. If Disabling Characteristics are gained mid-campaign, it should make intuitive sense for that character. Maybe they picked up an addiction, got their heart broken, have a new fear of a monster they've recently faced or are suffering the long-lasting impact of a serious injury they took. Regardless, this should be a negotiation between the player and Narrator.
 
 |                     Name                     |                             Description                             |  Duration  |  Source   |
 | :------------------------------------------: | :-----------------------------------------------------------------: | :--------: | :-------: |
@@ -2667,37 +2667,37 @@ Disabling characteristics represent the flaws a character has. This is an essent
 |           Disabling: Kleptomaniac            |          Desire to steal most things regardless of value.           | Indefinite | Backstory |
 |         Disabling: Betrayal Paranoia         |       Extreme belief that every person met will betray them.        | Indefinite | Backstory |
 |        Disabling: Government Paranoia        |    Extreme belief that the ruling class is run by an evil cult.     | Indefinite | Backstory |
-|       Disabling: Superstition Paranoia       |     Extreme belief in common superstition and old wives tales.      | Indefinite | Backstory |
+|       Disabling: Superstition Paranoia       |    Extreme belief in common superstitions and old wives' tales.     | Indefinite | Backstory |
 |             Disabling: Paranoia              |                     Irrational belief that ...                      | Indefinite | Backstory |
 | Disabling: Over-emotional (specific emotion) |                                                                     | Indefinite | Backstory |
 |           Disabling: Loose Cannon            |           Overwhelming predisposition towards rage/anger.           | Indefinite | Backstory |
-|       Disabling: Incontrollable Grief        |    Overwhelming grief that is triggered reminder of past trauma.    | Indefinite | Backstory |
+|       Disabling: Incontrollable Grief        |  Overwhelming grief that is triggered by reminders of past trauma.  | Indefinite | Backstory |
 |          Disabling: Very Forgetful           |      Often forgets plans, directions, people, items,  names...      | Indefinite | Backstory |
-|     Disabling: Athletics Overconfidence      |       Extremely overconfident in Athletics, cannot invest in.       | Indefinite | Backstory |
-|     Disabling: Endurance Overconfidence      |       Extremely overconfident in Endurance, cannot invest in.       | Indefinite | Backstory |
-|        Disabling: Lift Overconfidence        |         Extremely overconfident in Lift, cannot invest in.          | Indefinite | Backstory |
-|     Disabling: Dexterity Overconfidence      |       Extremely overconfident in Dexterity, cannot invest in.       | Indefinite | Backstory |
-|     Disabling: Perception Overconfidence     |      Extremely overconfident in Perception, cannot invest in.       | Indefinite | Backstory |
-|      Disabling: Stealth Overconfidence       |        Extremely overconfident in Stealth, cannot invest in.        | Indefinite | Backstory |
-|       Disabling: Logic Overconfidence        |         Extremely overconfident in Logic, cannot invest in.         | Indefinite | Backstory |
-|     Disabling: Knowledge Overconfidence      |       Extremely overconfident in Knowledge, cannot invest in.       | Indefinite | Backstory |
-|        Disabling: Will Overconfidence        |         Extremely overconfident in Will, cannot invest in.          | Indefinite | Backstory |
-|     Disabling: Deception Overconfidence      |       Extremely overconfident in Deception, cannot invest in.       | Indefinite | Backstory |
-|    Disabling: Intimidation Overconfidence    |     Extremely overconfident in Intimidation, cannot invest in.      | Indefinite | Backstory |
-|     Disabling: Persuasion Overconfidence     |      Extremely overconfident in Persuasion, cannot invest in.       | Indefinite | Backstory |
+|     Disabling: Athletics Overconfidence      |     Extremely overconfident in Athletics; cannot invest in it.      | Indefinite | Backstory |
+|     Disabling: Endurance Overconfidence      |     Extremely overconfident in Endurance; cannot invest in it.      | Indefinite | Backstory |
+|        Disabling: Lift Overconfidence        |        Extremely overconfident in Lift; cannot invest in it.        | Indefinite | Backstory |
+|     Disabling: Dexterity Overconfidence      |     Extremely overconfident in Dexterity; cannot invest in it.      | Indefinite | Backstory |
+|     Disabling: Perception Overconfidence     |     Extremely overconfident in Perception; cannot invest in it.     | Indefinite | Backstory |
+|      Disabling: Stealth Overconfidence       |      Extremely overconfident in Stealth; cannot invest in it.       | Indefinite | Backstory |
+|       Disabling: Logic Overconfidence        |       Extremely overconfident in Logic; cannot invest in it.        | Indefinite | Backstory |
+|     Disabling: Knowledge Overconfidence      |     Extremely overconfident in Knowledge; cannot invest in it.      | Indefinite | Backstory |
+|        Disabling: Will Overconfidence        |        Extremely overconfident in Will; cannot invest in it.        | Indefinite | Backstory |
+|     Disabling: Deception Overconfidence      |     Extremely overconfident in Deception; cannot invest in it.      | Indefinite | Backstory |
+|    Disabling: Intimidation Overconfidence    |    Extremely overconfident in Intimidation; cannot invest in it.    | Indefinite | Backstory |
+|     Disabling: Persuasion Overconfidence     |     Extremely overconfident in Persuasion; cannot invest in it.     | Indefinite | Backstory |
 |        Disabling: Incapable of Lying         |   (Specific parameters required, see Cogent website for examples)   | Indefinite | Backstory |
 |             Disabling: Addiction             |    Extreme addiction, suffers from withdrawals if not satisfied.    | Indefinite | Backstory |
 |             Disabling: Delusion              |  Belief of something to be real beyond the scope of simple faith.   | Indefinite | Backstory |
 |           Disabling: Imperceptive            |           Disadvantage to environmental Perception rolls.           | Indefinite | Backstory |
-|               Disabling: Blind               |            Unable to make sight based perception checks.            | Indefinite | Backstory |
-|               Disabling: Deaf                |           Unable to make hearing based perception checks.           | Indefinite | Backstory |
-|              Disabling: Anosmia              |            Unable to make smell based perception checks.            | Indefinite | Backstory |
-|              Disabling: Ageusia              |            Unable to make taste based perception checks.            | Indefinite | Backstory |
-|              Disabling: Anaphia              |            Unable to make touch based perception checks.            | Indefinite | Backstory |
+|               Disabling: Blind               |            Unable to make sight-based Perception checks.            | Indefinite | Backstory |
+|               Disabling: Deaf                |           Unable to make hearing-based Perception checks.           | Indefinite | Backstory |
+|              Disabling: Anosmia              |            Unable to make smell-based Perception checks.            | Indefinite | Backstory |
+|              Disabling: Ageusia              |            Unable to make taste-based Perception checks.            | Indefinite | Backstory |
+|              Disabling: Anaphia              |            Unable to make touch-based Perception checks.            | Indefinite | Backstory |
 |             Disabling: Gullible              |                Disadvantage versus Deception rolls.                 | Indefinite | Backstory |
 |          Disabling: Impressionable           |                Disadvantage versus Persuasion rolls.                | Indefinite | Backstory |
-|          Disabling: People Pleaser           |  Always try to make other people happy, even at their own expense.  | Indefinite | Backstory |
-|       Disabling: SKILL Overconfidence        |         Extremely overconfident in SKILL, cannot invest in.         | Indefinite | Backstory |
+|          Disabling: People Pleaser           | Always tries to make other people happy, even at their own expense. | Indefinite | Backstory |
+|       Disabling: SKILL Overconfidence        |       Extremely overconfident in SKILL; cannot invest in it.        | Indefinite | Backstory |
 |            Disabling: Illiterate             |                        Can't read or write.                         | Indefinite | Backstory |
 |         Disabling: Overly Nostalgic          |           Constantly reminiscing about the good old days.           | Indefinite | Backstory |
 
