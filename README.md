@@ -407,7 +407,7 @@ Vocations represent a character's job, class, or life path. A Player should chec
 
 **Governing Attributes:** The Attributes that govern the Vocation in question. A Vocation can have one or many Governing Attributes that logically would govern it. Determining what Governing Attributes a Vocation will have is ultimately up to the Narrator. In general, if it is logical that some change to an Attribute would meaningfully benefit/hurt the Vocation in question, then it should be added.
 
-**Vocational Skills:** These are the Vocational Skills that this Vocation enable the use of.
+**Vocational Skills:** These are the Vocational Skills that this Vocation enables the use of.
 
 **Description:** Describes what the Vocation is.
 
@@ -419,7 +419,7 @@ Vocations represent a character's job, class, or life path. A Player should chec
 |  Wizard  |       RFX, INT       | Body Magic, Fire Magic, Water Magic, Electricity Magic, Earth Magic, Air Magic, Cold Magic, Nature Magic, Poison Magic, Soul Magic, Light Magic, Shadow Magic, Mind Magic, Magnetic Magic, Sound Magic, Blood Magic, Acid Magic, Time Magic, Teleport Magic, Force Magic, Arcane Knowledge |            A scholar of the arcane arts, wielding powerful spells.            |
 |  Druid   |    RFX, INT, CHA     |                                       Shapeshifting Druidcraft, Fire Druidcraft, Water Druidcraft, Lightning Druidcraft, Earth Druidcraft, Air Druidcraft, Cold Druidcraft, Plant Druidcraft, Solar Druidcraft, Lunar Druidcraft, Thunder Druidcraft                                       | A mystical wielder of nature’s power, shaping the world through primal magic. |
 |          |                      |                                                                                                                                                                                                                                                                                            |                                                                               |
-|  Smith   |    STR, RFX, INT     |                                                                                                                                      Smithing, Repair                                                                                                                                      |      A craftsman who shapes raw materials into weapons, armor, and tools      |
+|  Smith   |    STR, RFX, INT     |                                                                                                                                      Smithing, Repair                                                                                                                                      |     A craftsman who shapes raw materials into weapons, armor, and tools.      |
 | Scholar  |       INT, CHA       |                                                                                                                             Performance, Homesteading, Drawing                                                                                                                             |           A learned mind devoted to uncovering knowledge and truth.           |
 | Merchant |       INT, CHA       |                                                                                                                                           Barter                                                                                                                                           |                        A shrewd negotiator and trader.                        |
 
@@ -447,41 +447,41 @@ A Vocational Skill is a Skill that falls under a Vocation. The Skill Level of a 
 
 **Description:** Describes how the Vocational Skill can be used.
 
-|              Name               | Governing Attributes |                                   Description                                   |
-| :-----------------------------: | :------------------: | :-----------------------------------------------------------------------------: |
-|          Hand Crossbow          |    STR, RFX, INT     |             Covers combat activities related using a Hand Crossbow.             |
-|         Light Crossbow          |    STR, RFX, INT     |            Covers combat activities related using a Light Crossbow.             |
-|         Heavy Crossbow          |    STR, RFX, INT     |            Covers combat activities related using a Heavy Crossbow.             |
-|                                 |                      |                                                                                 |
-|            Light Bow            |    STR, RFX, INT     |               Covers combat activities related using a Light Bow.               |
-|            Heavy Bow            |    STR, RFX, INT     |               Covers combat activities related using a Heavy Bow.               |
-|                                 |                      |                                                                                 |
-|          Exotic Ranged          |    STR, RFX, INT     |         Covers combat activities related using a Blowgun, Sling, etc...         |
-|                                 |                      |                                                                                 |
-|           Close Melee           |    STR, RFX, INT     |  Covers combat activities related using a dagger, hatchet, small club, etc...   |
-|                                 |                      |                                                                                 |
-|          Medium Melee           |    STR, RFX, INT     | Covers combat activities related using an Arming Sword, Battleaxe, mace, etc... |
-|                                 |                      |                                                                                 |
-|           Large Melee           |    STR, RFX, INT     |    Covers combat activities related using a Longsword, Waraxe, Maul, etc...     |
-|                                 |                      |                                                                                 |
-|           Reach Melee           |    STR, RFX, INT     |   Covers combat activities related using a Greatsword, Poleaxe, Pike, etc...    |
-|                                 |                      |                                                                                 |
-|          Exotic Melee           |    STR, RFX, INT     |              Covers combat activities related using a Whip, etc...              |
-|                                 |                      |                                                                                 |
-|          Primal Melee           |    STR, RFX, INT     |          Covers combat activities related using a Claws, Fangs, etc...          |
-|                                 |                      |                                                                                 |
-|           Small Guns            |    STR, RFX, INT     |    Covers combat activities related using a Handgun, Sub-machine Gun, etc...    |
-|           Medium Guns           |    STR, RFX, INT     |             Covers combat activities related using a Rifle, etc...              |
-|           Heavy Guns            |    STR, RFX, INT     |  Covers combat activities related using a Machine Gun, Rocket launcher, etc...  |
-|                                 |                      |                                                                                 |
-|  Battlefield Tactics Knowledge  |         INT          |             Knowledge around the tactics and formations of troops.              |
-|            Tracking             |       RFX, INT       |                     Covers activities related to tracking.                      |
-|       Survival Knowledge        |         INT          |            Covers activities related to surviving in the wilderness.            |
-|             Riding              |       STR, RFX       |    Covers activities related to riding, controlling, and staying on a mount.    |
-|           Lockpicking           |       RFX, INT       |              The ability to bypass locks using tools and finesse.               |
-|          Pickpocketing          |    RFX, INT, CHA     |     The art of stealthily lifting items from a person without their notice.     |
-|     Infiltration Knowledge      |         INT          |       Expertise in planning and executing covert entry into secure areas.       |
-|             Barter              |       INT, CHA       |                        Covers acts related to bartering                         |
+|              Name               | Governing Attributes |                                    Description                                     |
+| :-----------------------------: | :------------------: | :--------------------------------------------------------------------------------: |
+|          Hand Crossbow          |    STR, RFX, INT     |             Covers combat activities related to using a Hand Crossbow.             |
+|         Light Crossbow          |    STR, RFX, INT     |            Covers combat activities related to using a Light Crossbow.             |
+|         Heavy Crossbow          |    STR, RFX, INT     |            Covers combat activities related to using a Heavy Crossbow.             |
+|                                 |                      |                                                                                    |
+|            Light Bow            |    STR, RFX, INT     |               Covers combat activities related to using a Light Bow.               |
+|            Heavy Bow            |    STR, RFX, INT     |               Covers combat activities related to using a Heavy Bow.               |
+|                                 |                      |                                                                                    |
+|          Exotic Ranged          |    STR, RFX, INT     |         Covers combat activities related to using a Blowgun, Sling, etc...         |
+|                                 |                      |                                                                                    |
+|           Close Melee           |    STR, RFX, INT     |  Covers combat activities related to using a dagger, hatchet, small club, etc...   |
+|                                 |                      |                                                                                    |
+|          Medium Melee           |    STR, RFX, INT     | Covers combat activities related to using an Arming Sword, Battleaxe, mace, etc... |
+|                                 |                      |                                                                                    |
+|           Large Melee           |    STR, RFX, INT     |    Covers combat activities related to using a Longsword, Waraxe, Maul, etc...     |
+|                                 |                      |                                                                                    |
+|           Reach Melee           |    STR, RFX, INT     |   Covers combat activities related to using a Greatsword, Poleaxe, Pike, etc...    |
+|                                 |                      |                                                                                    |
+|          Exotic Melee           |    STR, RFX, INT     |              Covers combat activities related to using a Whip, etc...              |
+|                                 |                      |                                                                                    |
+|          Primal Melee           |    STR, RFX, INT     |           Covers combat activities related to using claws, fangs, etc...           |
+|                                 |                      |                                                                                    |
+|           Small Guns            |    STR, RFX, INT     |    Covers combat activities related to using a Handgun, Sub-machine Gun, etc...    |
+|           Medium Guns           |    STR, RFX, INT     |             Covers combat activities related to using a Rifle, etc...              |
+|           Heavy Guns            |    STR, RFX, INT     |  Covers combat activities related to using a Machine Gun, Rocket launcher, etc...  |
+|                                 |                      |                                                                                    |
+|  Battlefield Tactics Knowledge  |         INT          |               Knowledge around the tactics and formations of troops.               |
+|            Tracking             |       RFX, INT       |                       Covers activities related to tracking.                       |
+|       Survival Knowledge        |         INT          |             Covers activities related to surviving in the wilderness.              |
+|             Riding              |       STR, RFX       |     Covers activities related to riding, controlling, and staying on a mount.      |
+|           Lockpicking           |       RFX, INT       |                The ability to bypass locks using tools and finesse.                |
+|          Pickpocketing          |    RFX, INT, CHA     |      The art of stealthily lifting items from a person without their notice.       |
+|     Infiltration Knowledge      |         INT          |        Expertise in planning and executing covert entry into secure areas.         |
+|             Barter              |       INT, CHA       |                         Covers acts related to bartering.                          |
 |            Smithing             |    STR, RFX, INT     |                Covers acts related to smithing, forging, etc...                 |
 |             Repair              |       RFX, INT       |        Covers activities related to repairing and maintaining equipment.        |
 |        Arcane Knowledge         |         INT          |                   Knowledge related to the arcane and magic.                    |
@@ -510,9 +510,9 @@ A Vocational Skill is a Skill that falls under a Vocation. The Skill Level of a 
 |         Teleport Magic          |       RFX, INT       |                               No description yet.                               |
 |           Force Magic           |       RFX, INT       |                               No description yet.                               |
 
-Vocational Skills can often resolve in a single roll what without it would turn into a sequence of possibly more difficult Core Skill checks, which opens up more possibilities for failure.
+Vocational Skills can often resolve in a single roll what would otherwise take a sequence of possibly more difficult Core Skill checks, each of which opens up more possibilities for failure.
 
-For example, a Warrior and Rogue are trying to pickpocket a letter from a courier. The Warrior wants to try first, so the Narrator has the Warrior describe how he will accomplish this. The Warrior first says he will try to determine the optimal spot along the courier's path to get close without raising suspicion, then he will roughly bump into the courier, help pick up the now scattered letters, then quickly pocket the letter in question before the courier can notice. The Narrator first asks the Warrior to make a series of checks starting with a Knowledge Check, and then a Dexterity check. If at any point during the checks, if the Warrior had failed a check his plan could've been ruined. However, if the Rogue has the Pickpocketing Vocational Skill, he would have had to only roll one check in a Skill he is likely more proficient at since he didn't have to invest into 2 different Skills.
+For example, a Warrior and Rogue are trying to pickpocket a letter from a courier. The Warrior wants to try first, so the Narrator has the Warrior describe how he will accomplish this. The Warrior first says he will try to determine the optimal spot along the courier's path to get close without raising suspicion, then he will roughly bump into the courier, help pick up the now scattered letters, then quickly pocket the letter in question before the courier can notice. The Narrator first asks the Warrior to make a series of checks starting with a Knowledge Check, and then a Dexterity check. If at any point during the checks the Warrior had failed a check, his plan could've been ruined. However, if the Rogue had the Pickpocketing Vocational Skill, he would have only had to roll one check in a Skill he is likely more proficient at since he didn't have to invest into 2 different Skills.
 
 When determining what a Vocational Skill's Governing Attributes would be, it is often handy to ask what sequence of Core Skills would be required to attempt the same thing. Based on what Core Skills a character would've had to perform, you can usually infer what Governing Attributes the Vocational Skill will have. Below are some examples of Vocational Skills for certain Vocations.
 
@@ -556,11 +556,11 @@ Our character has 0 STR, 1 RFX, 1 INT, and 0 CHA.
 
 Contested Checks occur when two characters' actions conflict. The most obvious example of this is fighting, though other examples include drinking contests, arm wrestling, or stealth vs perception.
 
-When a Tied Contested Check occurs, neither side makes any progress and the contested check is a stalemate. If this contested check happens within a combat round, then the stalemate is only applicable on that round. After The Narrator has narratively described the stalemate if both sides initiate the contested check again, they roll off again.
+When a Tied Contested Check occurs, neither side makes any progress and the contested check is a stalemate. If this contested check happens within a combat round, then the stalemate is only applicable on that round. After the Narrator has narratively described the stalemate, if both sides initiate the contested check again, they roll off again.
 
 Sometimes, a character might actually want a stalemate with neither side making progress. Here are some examples:
 
-- If a character is fighting a foe they have no chance of handling on their own, a stalemate is good as just holding them off until backup arrives is the smart move.
+- If a character is fighting a foe they have no chance of handling on their own, a stalemate is good, as just holding them off until backup arrives is the smart move.
 - If a character is already successfully hidden from their opponent, then when their opponent tries to detect where they are hiding, a stalemate means they get to remain in stealth.
 - If a character is trying to keep their eyes on an enemy trying to hide, then when their opponent tries to hide, a stalemate means they can still see the opponent.
 
@@ -574,7 +574,7 @@ A rogue and a knight are fighting each other in combat. The rogue wants to use t
 
 **Combat example 3:**
 
-A rogue and a knight are fighting each other in combat. The rogue has already used the dim light of the room to successfully hide behind some crates last round. The knight declares he is trying to find the rogue on his turn and attack him. The rogue rolls stealth and the knight rolls perception. They both get 2 wins. The contest check is a stalemate and the rogue remains hidden. The rogue uses his stealth to sneak attack the knight.
+A rogue and a knight are fighting each other in combat. The rogue has already used the dim light of the room to successfully hide behind some crates last round. The knight declares he is trying to find the rogue on his turn and attack him. The rogue rolls stealth and the knight rolls perception. They both get 2 wins. The contested check is a stalemate and the rogue remains hidden. The rogue uses his stealth to sneak attack the knight.
 
 **Non-combat example:**
 
@@ -598,7 +598,7 @@ Super Advantage/Disadvantage completely overrides Advantage and Disadvantage on 
 
 For a given roll, one source of Advantage will cancel out with one source of Disadvantage, and vice versa.
 
-If after canceling out Advantage and Disadvantage a character is left with neither Advantage or Disadvantage, then they would roll normally. Otherwise, if a character is left with one or multiple sources of Advantage, then they would roll with Advantage. Finally, if a character is left with one or multiple sources of Disadvantage, then they would roll with Disadvantage.
+If after canceling out Advantage and Disadvantage a character is left with neither Advantage nor Disadvantage, then they would roll normally. Otherwise, if a character is left with one or multiple sources of Advantage, then they would roll with Advantage. Finally, if a character is left with one or multiple sources of Disadvantage, then they would roll with Disadvantage.
 
 In the extreme case that a character has Super Advantage and Super Disadvantage, they cancel out the same way Advantage and Disadvantage do.
 
@@ -610,17 +610,17 @@ It must make logical sense to the Narrator as to why the "assisting" Dice Pool w
 
 Assists can never use the same Skill for the "assisting" and "primary" Dice Pools. For instance, a character could never assist another character's Lift Check with their own Lift Check, they would instead use the Collaboration Skill Check rules.
 
-Multiple characters can assist the same "primary" Dice Pool. If they are assisting using the same Skill their assists rolls will use the Collaboration Skill Check rules for that assist. If they are using different Skills as Assists, handle each assist roll separately before seeing if the resulting Advantages/Disadvantages cancel out, with whatever remains being applied to the "primary" Dice Pool.
+Multiple characters can assist the same "primary" Dice Pool. If they are assisting using the same Skill their assist rolls will use the Collaboration Skill Check rules for that assist. If they are using different Skills as Assists, handle each assist roll separately before seeing if the resulting Advantages/Disadvantages cancel out, with whatever remains being applied to the "primary" Dice Pool.
 
 **The CL for Assists starts at CL 3 and should RARELY be lower than that.** However, it is up to the Narrator to decide if it should be higher than CL 3. In general, most Assists, unless extremely unlikely to aid the current situation, will be made at CL 3.
 
-If the "assisting" Dice Pool achieved more wins than the Assist CL, Advantage is gained on the "primary" Dice Pool. If the "assisting" Dice Pool achieved Wins equal to the Assist CL, neither Advantage or Disadvantage is gained on the "primary" Dice Pool. If the Assist check achieved fewer wins than the Assists CL, Disadvantage is gained on the "primary" Dice Pool.
+If the "assisting" Dice Pool achieved more wins than the Assist CL, Advantage is gained on the "primary" Dice Pool. If the "assisting" Dice Pool achieved Wins equal to the Assist CL, neither Advantage nor Disadvantage is gained on the "primary" Dice Pool. If the Assist check achieved fewer wins than the Assist CL, Disadvantage is gained on the "primary" Dice Pool.
 
 **Example 1:**
 
 Thrak the Barbarian is trying to lift a big rock. Bob the Bard decides he is going to play some motivational music on his guitar to Assist Thrak. In this example, Thrak's Lift is the "primary" Dice Pool and Bob's Performance Vocational Skill is the "assisting" Dice Pool.
 
-The Narrator agrees as it makes logical sense. The Narrator sets a CL 3 Performance Check for the Assists. Bob rolls his Performance Vocational skill and gets 4 wins, resulting in Advantage for Thrak's Lift Check. In a parallel reality, Bob only gets 3 wins, and his song doesn't help or hurt Thrak's Check. In another parallel reality, Bob only gets 2 wins on his Performance Check, which produces such horrible music it distracts Thrak resulting in Disadvantage to Thrak's Lift Check.
+The Narrator agrees as it makes logical sense. The Narrator sets a CL 3 Performance Check for the Assist. Bob rolls his Performance Vocational skill and gets 4 wins, resulting in Advantage for Thrak's Lift Check. In a parallel reality, Bob only gets 3 wins, and his song doesn't help or hurt Thrak's Check. In another parallel reality, Bob only gets 2 wins on his Performance Check, which produces such horrible music it distracts Thrak resulting in Disadvantage to Thrak's Lift Check.
 
 **Example 2:**
 
@@ -630,15 +630,15 @@ The Narrator agrees as it makes logical sense. The Narrator sets the CL of the A
 
 **Example 3:**
 
-Javk Wick the rogue is in combat. Javk and his enemy are in melee combat and the ground is covered in oil. The Narrator declares that anyone standing in the slick oil has Disadvantage on their combat roll. Javk's player asks the Narrator if he could Assist his combat roll with his dagger with Dexterity. Javk's player wants to use his character's balance and fancy foot work to nullify the Disadvantage from the slippery oil.
+Javk Wick the rogue is in combat. Javk and his enemy are in melee combat and the ground is covered in oil. The Narrator declares that anyone standing in the slick oil has Disadvantage on their combat roll. Javk's player asks the Narrator if he could Assist his combat roll with his dagger with Dexterity. Javk's player wants to use his character's balance and fancy footwork to nullify the Disadvantage from the slippery oil.
 
 The Narrator agrees, setting the Assist to CL 3 due to the slippery oil patches covering the floor. Javk gets 4 Wins from his Assist, giving him advantage on his dagger's combat roll. The Advantage and Disadvantage cancel out leaving him with a normal roll.
 
 ## The Fate Roll
 
-The Fate Roll can be used by the Narrator to let the roll of a dice decide what direction the story will move in, be that for or against the goals and desires of the players.
+The Fate Roll can be used by the Narrator to let the roll of a die decide what direction the story will move in, be that for or against the goals and desires of the players.
 
-A Fate Roll is made with a D20 and is made by the Narrator or designated to a Player by the Narrator. The higher the roll is, the better the result is for the players. Rolling a 20 is considered a critical success, and may allow the Narrator to assign exceptionally advantageous circumstances to the players. The lower the roll is, the worse the result is for the players. Rolling a 1 is always to be considered a critical failure, and will result in an extremely unfavorable outcome for the players. Whether they be revealed as immediate or delayed consequences is up to the Narrator.
+A Fate Roll is made with a D20 and is made by the Narrator or designated to a Player by the Narrator. The higher the roll is, the better the result is for the players. Rolling a 20 is considered a critical success, and may allow the Narrator to assign exceptionally advantageous circumstances to the players. The lower the roll is, the worse the result is for the players. Rolling a 1 is always to be considered a critical failure, and will result in an extremely unfavorable outcome for the players. Whether these are revealed as immediate or delayed consequences is up to the Narrator.
 
 These rolls may be used in situations of great intensity to help the Narrator guide the path of the action. They may be used to help break up monotony at random times to see if something good or bad occurs or even what the weather is.
 

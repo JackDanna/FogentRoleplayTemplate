@@ -1,28 +1,28 @@
 Name,GoverningAttributes,Description
-Hand Crossbow,"STR, RFX, INT",Covers combat activities related using a Hand Crossbow.
-Light Crossbow,"STR, RFX, INT",Covers combat activities related using a Light Crossbow.
-Heavy Crossbow,"STR, RFX, INT",Covers combat activities related using a Heavy Crossbow.
+Hand Crossbow,"STR, RFX, INT",Covers combat activities related to using a Hand Crossbow.
+Light Crossbow,"STR, RFX, INT",Covers combat activities related to using a Light Crossbow.
+Heavy Crossbow,"STR, RFX, INT",Covers combat activities related to using a Heavy Crossbow.
 ,,
-Light Bow,"STR, RFX, INT",Covers combat activities related using a Light Bow.
-Heavy Bow,"STR, RFX, INT",Covers combat activities related using a Heavy Bow.
+Light Bow,"STR, RFX, INT",Covers combat activities related to using a Light Bow.
+Heavy Bow,"STR, RFX, INT",Covers combat activities related to using a Heavy Bow.
 ,,
-Exotic Ranged,"STR, RFX, INT","Covers combat activities related using a Blowgun, Sling, etc..."
+Exotic Ranged,"STR, RFX, INT","Covers combat activities related to using a Blowgun, Sling, etc..."
 ,,
-Close Melee,"STR, RFX, INT","Covers combat activities related using a dagger, hatchet, small club, etc..."
+Close Melee,"STR, RFX, INT","Covers combat activities related to using a dagger, hatchet, small club, etc..."
 ,,
-Medium Melee,"STR, RFX, INT","Covers combat activities related using an Arming Sword, Battleaxe, mace, etc..."
+Medium Melee,"STR, RFX, INT","Covers combat activities related to using an Arming Sword, Battleaxe, mace, etc..."
 ,,
-Large Melee,"STR, RFX, INT","Covers combat activities related using a Longsword, Waraxe, Maul, etc..."
+Large Melee,"STR, RFX, INT","Covers combat activities related to using a Longsword, Waraxe, Maul, etc..."
 ,,
-Reach Melee,"STR, RFX, INT","Covers combat activities related using a Greatsword, Poleaxe, Pike, etc..."
+Reach Melee,"STR, RFX, INT","Covers combat activities related to using a Greatsword, Poleaxe, Pike, etc..."
 ,,
-Exotic Melee,"STR, RFX, INT","Covers combat activities related using a Whip, etc..."
+Exotic Melee,"STR, RFX, INT","Covers combat activities related to using a Whip, etc..."
 ,,
-Primal Melee,"STR, RFX, INT","Covers combat activities related using a Claws, Fangs, etc..."
+Primal Melee,"STR, RFX, INT","Covers combat activities related to using claws, fangs, etc..."
 ,,
-Small Guns,"STR, RFX, INT","Covers combat activities related using a Handgun, Sub-machine Gun, etc..."
-Medium Guns,"STR, RFX, INT","Covers combat activities related using a Rifle, etc..."
-Heavy Guns,"STR, RFX, INT","Covers combat activities related using a Machine Gun, Rocket launcher, etc..."
+Small Guns,"STR, RFX, INT","Covers combat activities related to using a Handgun, Sub-machine Gun, etc..."
+Medium Guns,"STR, RFX, INT","Covers combat activities related to using a Rifle, etc..."
+Heavy Guns,"STR, RFX, INT","Covers combat activities related to using a Machine Gun, Rocket launcher, etc..."
 ,,
 Battlefield Tactics Knowledge,INT,Knowledge around the tactics and formations of troops.
 Tracking,"RFX, INT",Covers activities related to tracking.
@@ -31,7 +31,7 @@ Riding,"STR, RFX","Covers activities related to riding, controlling, and staying
 Lockpicking,"RFX, INT",The ability to bypass locks using tools and finesse.
 Pickpocketing,"RFX, INT, CHA",The art of stealthily lifting items from a person without their notice.
 Infiltration Knowledge,INT,Expertise in planning and executing covert entry into secure areas.
-Barter,"INT, CHA",Covers acts related to bartering
+Barter,"INT, CHA",Covers acts related to bartering.
 Smithing,"STR, RFX, INT","Covers acts related to smithing, forging, etc..."
 Repair,"RFX, INT",Covers activities related to repairing and maintaining equipment.
 Arcane Knowledge,INT,Knowledge related to the arcane and magic.
