@@ -683,7 +683,7 @@ This section defines the different units of measure that a game will use.
 
 ### Using a Battle Map
 
-When using a grid Battle Map for combat, it is important to inform your players the dimensions of each part of the grid. For instance, most gridded battle maps have each square represent a 5 ft x 5 ft square.
+When using a grid Battle Map for combat, it is important to inform your players of the dimensions of each part of the grid. For instance, most gridded battle maps have each square represent a 5 ft x 5 ft square.
 
 ## Range
 
@@ -771,17 +771,17 @@ The final result of all of the Ranges would be "Long (Normal): 0 - 140 ft, Long 
 
 An Area Of Effect describes a 3D space. They can be used to describe any action that will cover a chunk of space, often used for certain attacks such as explosions.
 
-All Area Of Effects will have a point of origin from which they will emanate from. This will vary based on the different shapes of the Area of Effects.
+All Area Of Effects will have a point of origin from which they will emanate. This will vary based on the different shapes of the Area of Effects.
 
 If an Area Of Effect specifies "(Disadvantage)", "(Super Disadvantage)", "(Advantage)", or "(Super Advantage)" as part of its name then the Dice Pool that will be rolled for that action will gain the corresponding option from the "Advantage and Disadvantage" rules section.
 
 Often, an action will have multiple Area Of Effects, such as when trying to add gradations of effectiveness to some action.
 
-For example let's say we want to add gradations to how effective a modern hand grenade is. We will use 3 nested Spheres. The inner most Area Of Effect Sphere will represent the "kill radius" for our explosion, so we'll specify "(Normal)" in its name. The middle Area Of Effect Sphere will represent the "casualty radius" where you're more likely to get injured than die, so we'll specify "(Disadvantage)" in its name. The outer most Sphere will represent where you'd be mostly safe but might catch an unlucky piece of shrapnel, so we'll specify "(Super Disadvantage)" on its name. So our grenade action's Area Of Effects would be "Grenade Explosion (Normal), Grenade Explosion (Disadvantage), Grenade Explosion (Super Disadvantage)".
+For example, let's say we want to add gradations to how effective a modern hand grenade is. We will use 3 nested Spheres. The innermost Area Of Effect Sphere will represent the "kill radius" for our explosion, so we'll specify "(Normal)" in its name. The middle Area Of Effect Sphere will represent the "casualty radius" where you're more likely to get injured than die, so we'll specify "(Disadvantage)" in its name. The outermost Sphere will represent where you'd be mostly safe but might catch an unlucky piece of shrapnel, so we'll specify "(Super Disadvantage)" in its name. So our grenade action's Area Of Effects would be "Grenade Explosion (Normal), Grenade Explosion (Disadvantage), Grenade Explosion (Super Disadvantage)".
 
 If Area Of Effects from an action overlap each other, then the most advantageous Area Of Effects can be used.
 
-Area Of Effects with a "... Per Dice" column can scale with the size of the Governing Skill Dice Pool. For example, this could be used for magic users to have the size of their area of effects scaling with their proficiency with their magic.
+Area Of Effects with a "... Per Dice" column can scale with the size of the Governing Skill Dice Pool. For example, this could be used for magic users to have the size of their Areas Of Effect scaling with their proficiency with their magic.
 
 ### Box
 
@@ -809,7 +809,7 @@ Point of Origin: The center of the Sphere
 
 Point of Origin: A Cone point of origin will be the narrowest point of the cone, from which it will emanate.
 
-If a cone has an angle of 53.13 degrees, then the cone's width is equal to its length at any given point. Which means that the cone's area of effect is specified by its maximum length. For example, a cone spell with a range of 15 ft will extend up to 15 ft away from the point of origin, and at any point, its width matches its length.
+If a cone has an angle of 53.13 degrees, then the cone's width is equal to its length at any given point, which means the cone's area of effect is specified by its maximum length. For example, a cone spell with a range of 15 ft will extend up to 15 ft away from the point of origin, and at any point, its width matches its length.
 
 |          Name           | Angle | Length Base | Length Per Dice |
 | :---------------------: | :---: | :---------: | :-------------: |
@@ -835,9 +835,9 @@ When cases arise where an action is performed with a combination of a Range with
 
 ## Uses Per Round
 
-Uses Per Round represent the number of times an action can be performed during a round. Taking firearms as an example, the faster the fire rate and easier it is to reload, the better its Uses Per Round should be. A flintlock pistol should have a far slower Uses Per Round as compared to a semi-automatic pistol.
+Uses Per Round represents the number of times an action can be performed during a round. Taking firearms as an example, the faster the fire rate and easier it is to reload, the better its Uses Per Round should be. A flintlock pistol should have a far slower Uses Per Round as compared to a semi-automatic pistol.
 
-If a character completely depletes their Uses Per Round for a combat round they can no longer use their Combat Roll for that combat round and are instead forced to use an Evasion Roll if they are being engaged.
+If a character completely depletes their Uses Per Round for a combat round, they can no longer use their Combat Roll for that combat round and are instead forced to use an Evasion Roll if they are being engaged.
 
 If Optional Max is a number then it describes an upper bound for the Uses Per Round's calculation result. If it's "None" then there is no upper bound.
 
@@ -871,11 +871,11 @@ On a round where an action IS prepared (example: your Heavy Crossbow is loaded),
 
 On a round where an action is NOT prepared (example: your Heavy Crossbow is unloaded), if the Uses Per Round calculation result is greater than or equal to 0.5 and less than 1, 1 round must be spent preparing in order to use this action again. If the result is greater than 0 and less than 0.5, your character must spend 2 rounds preparing.
 
-While preparing the "Off Guard" Combat Modifier is gained. If engaged during this time characters can still attempt to perform an Evasion Roll.
+While preparing, the "Off Guard" Combat Modifier is gained. If engaged during this time, characters can still attempt to perform an Evasion Roll.
 
 #### Uses Per Round if character is using multiple loaded weapons
 
-If characters have loaded weapons (for instance loaded muzzle loading firearms) within easy access, they can forgo loading, and use a faster Uses Per Round type that the Narrator decides. For instance, for muzzle loading pistols being drawn from a chest rig, "Swift" seems like a reasonable Uses Per Round type.
+If characters have loaded weapons (for instance loaded muzzle-loading firearms) within easy access, they can forgo loading and use a faster Uses Per Round type that the Narrator decides. For instance, for muzzle-loading pistols being drawn from a chest rig, "Swift" seems like a reasonable Uses Per Round type.
 
 #### Example
 
@@ -891,8 +891,8 @@ A Destiny Point represents a player's ability to tip the scales of fate in favor
 
 Destiny Point Effects are for the following two kinds of characters:
 
-- Player Characters are given "Destiny Points" and "Destiny Resistance" by default. "Destiny Points" allows players to influence the story at key moments they decide. "Destiny Resistance" is mainly to prevent Player Characters from wasting all their Destiny Points against one another on silly rolls.
-- Villain/Boss NPC can be given different combinations of these effects to dramatically increase how dangerous they are. Nothing scares players quite like telling them Destiny Points don't work versus a powerful foe...
+- Player Characters are given "Destiny Points" and "Destiny Resistance" by default. "Destiny Points" allow players to influence the story at key moments they decide. "Destiny Resistance" is mainly to prevent Player Characters from wasting all their Destiny Points against one another on silly rolls.
+- Villain/Boss NPCs can be given different combinations of these effects to dramatically increase how dangerous they are. Nothing scares players quite like telling them Destiny Points don't work versus a powerful foe...
 
 Destiny points are awarded when players perform actions that the Narrator wants to encourage.
 
@@ -907,7 +907,7 @@ Destiny points are awarded when players perform actions that the Narrator wants 
 
 An Effect simply describes some way a character or item could have an effect on the narrative. Effects can be placed on characters or items.
 
-All effect have a "Name", "Description", "Duration", and "Source" though they may have additional fields beyond these.
+All Effects have a "Name", "Description", "Duration", and "Source" though they may have additional fields beyond these.
 
 **Name:** The name of the Effect.
 
@@ -915,7 +915,7 @@ All effect have a "Name", "Description", "Duration", and "Source" though they ma
 
 **Duration:** Describes how long the Effect itself will be active.
 
-**Source:** Describes where the effect came from. If the Effect is innate to the character, such as using their bare hands as weapons, use "Innate". If an Effect is coming from an item, such as a magic ring, use the name of the item. If from some 4th wall breaking source, such as special Effects only given to players, use "The Narrator".
+**Source:** Describes where the effect came from. If the Effect is innate to the character, such as using their bare hands as weapons, use "Innate". If an Effect is coming from an item, such as a magic ring, use the name of the item. If from some fourth-wall-breaking source, such as special Effects only given to players, use "The Narrator".
 
 **Examples:**
 
@@ -936,13 +936,13 @@ All of the following examples could affect the narrative.
 - A character having the ability to carry equipment (Container Effect)
 - An item being able to contain other items, such as a backpack (Container Effect)
 - A character being able to move during a Combat Round (Movement Speed Effect)
-- An item giving the wielder some improved ability to move in Combat Round (Movement Speed)
+- An item giving the wielder some improved ability to move in a Combat Round (Movement Speed Effect)
 
 ## Attribute Dice Mod Effect
 
 An Attribute Dice Mod adds or subtracts dice for Dice Pools if they are governed by at least one of the Attributes specified.
 
-**Affected Attributes:** If any skill is governed by at least one of the attribute listed, then apply the Dice Pool Modifier to that Skill's Dice Pool.
+**Affected Attributes:** If any skill is governed by at least one of the Attributes listed, then apply the Dice Pool Modifier to that Skill's Dice Pool.
 
 **Dice Pool Modifier:** The Dice Pool Modifier that will be applied to the Dice Pools.
 
@@ -950,7 +950,7 @@ An Attribute Dice Mod adds or subtracts dice for Dice Pools if they are governed
 
 Injury is handled as part of the narrative with dice penalties being applied per injury to a character's dice checks.
 
-Typical "status effects" such as being poisoned, frostbitten, bleeding, madness, etc... are handled elegantly through the injury system. For instance, if you were dealt a Serious Injury by mild poison mist, then narratively explain it as getting a large breathful. If the character instead was dealt a Serious injury by an extremely lethal poison mist, then narratively it would be explained as only getting a small whiff. The resulting dice penalty acts as your "status effect" debuffing your character until they are resolved. For instance, anti-venom might be able to remove the poison injury or warming up by a fire might reduce hypothermia from the cold.
+Typical "status effects" such as being poisoned, frostbitten, bleeding, madness, etc... are handled elegantly through the injury system. For instance, if you were dealt a Serious Injury by mild poison mist, then narratively explain it as getting a large lungful. If the character instead was dealt a Serious Injury by an extremely lethal poison mist, then narratively it would be explained as only getting a small whiff. The resulting dice penalty acts as your "status effect" debuffing your character until it is resolved. For instance, anti-venom might be able to remove the poison injury or warming up by a fire might reduce hypothermia from the cold.
 
 |       Name        |                                                                                            Description                                                                                             |        Duration         |      Source      | Affected Attributes | Dice Pool Modifier |
 | :---------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :---------------------: | :--------------: | :-----------------: | :----------------: |
@@ -962,19 +962,19 @@ Typical "status effects" such as being poisoned, frostbitten, bleeding, madness,
 
 ### Weight Class
 
-Weight Class represent the physical strain of carrying equipment. Some characters will purposefully be in a higher weight class to gain the benefits of heavier armor and weapons, making up for their Carry weight penalty with better gear.
+Weight Class represents the physical strain of carrying equipment. Some characters will purposefully be in a higher weight class to gain the benefits of heavier armor and weapons, making up for their Carry Weight penalty with better gear.
 
 |            Name            |            Description             |  Duration  |                     Source                     | Affected Attributes | Dice Pool Modifier |
 | :------------------------: | :--------------------------------: | :--------: | :--------------------------------------------: | :-----------------: | :----------------: |
-|    Weight Class: Light     | -0d to STR/RFX governed Dice Pools | Indefinite | 0% =< Equipment Weight <= 25% of Carry Weight  |      STR, RFX       |        -0d         |
+|    Weight Class: Light     | -0d to STR/RFX governed Dice Pools | Indefinite | 0% <= Equipment Weight <= 25% of Carry Weight  |      STR, RFX       |        -0d         |
 |    Weight Class: Medium    | -1d to STR/RFX governed Dice Pools | Indefinite | 25% < Equipment Weight <= 50% of Carry Weight  |      STR, RFX       |        -1d         |
 |    Weight Class: Heavy     | -2d to STR/RFX governed Dice Pools | Indefinite | 50% < Equipment Weight <= 75% of Carry Weight  |      STR, RFX       |        -2d         |
 |  Weight Class: Very Heavy  | -3d to STR/RFX governed Dice Pools | Indefinite | 75% < Equipment Weight <= 100% of Carry Weight |      STR, RFX       |        -3d         |
-| Weight Class: Overburdened | -4d to STR/RFX governed Dice Pools | Indefinite |    100% < Equipment Weight of Carry Weight     |      STR, RFX       |        -4d         |
+| Weight Class: Overburdened | -4d to STR/RFX governed Dice Pools | Indefinite |    100% of Carry Weight < Equipment Weight     |      STR, RFX       |        -4d         |
 
 ## Skill Dice Mod Effect
 
-Adds or subtracts dice from the specified Skills/Vocations Dice Pools.
+Adds or subtracts dice from the specified Skills'/Vocations' Dice Pools.
 
 **Affected Skills:** The Skills/Vocations that are affected.
 
@@ -1079,7 +1079,7 @@ The character can choose to take the static amount of wins or roll.
 
 **Rolled Wins:** The wins achieved by rolling the Defending Skill's Dice Pool count as Defense.
 
-If in combat, the amount of wins gained from a Defending Skill remain for an entire round.
+If in combat, the number of wins gained from a Defending Skill remains for an entire round.
 
 #### Example
 
@@ -1099,17 +1099,17 @@ Most Armor has a Defense. For item creation purposes, determining what portions 
 - Leg Armor
 - Shield
 
-A character can wear two pieces of armor on the same body part, such as wearing a gambeson shirt under chain mail shirt or a breastplate, which was most certainly done in history.
+A character can wear two pieces of armor on the same body part, such as wearing a gambeson shirt under a chainmail shirt or a breastplate, which was most certainly done in history.
 
 ### Shields
 
-Shields generally takes up one of the character's hands when in use. Characters not actively using their shield do not benefit from the additional defense.
+Shields generally take up one of the character's hands when in use. Characters not actively using their shield do not benefit from the additional defense.
 
 ### Defending against Injury with multiple Damage Types
 
 In the rare case where a character is having to defend from an injury coming from multiple Damage Types, the Narrator can decide to use one of the two following rules:
 
-1) The defending character can average add all the Defense's against the Damage Types in question, then divide by the number of Damage Types. The result can act as the Defense against the incoming attack.
+1) The defending character can add all the Defenses against the Damage Types in question, then divide by the number of Damage Types. The result can act as the Defense against the incoming attack.
 2) The attacking character has to choose which Damage Type is primary, which the defender will be able to defend against.
 
 ## Resource Pool Max Calculation
@@ -1128,9 +1128,9 @@ Resource Pool Max Calculation Result = (Base Amount) + (Governing Vocation Resou
 
 **Name:** The name of the Resource Pool Max Calculation
 
-**Optional Governing Skill Name:** If "None" then the "(Skill Dice Pool Size)" is 0. Otherwise, represent the Skill whose Dice Pool Size will be used in the calculation.
+**Optional Governing Skill Name:** If "None" then the "(Skill Dice Pool Size)" is 0. Otherwise, represents the Skill whose Dice Pool Size will be used in the calculation.
 
-**Optional Governing Vocation Name:** If "None" then the "(Vocation Dice Pool Size)" is 0. Otherwise, represent the Vocation whose Dice Pool Size will be used in the calculation.
+**Optional Governing Vocation Name:** If "None" then the "(Vocation Dice Pool Size)" is 0. Otherwise, represents the Vocation whose Dice Pool Size will be used in the calculation.
 
 |                Name                 | Base Amount | Optional Governing Skill Name | Optional Governing Vocation Name |
 | :---------------------------------: | :---------: | :---------------------------: | :------------------------------: |
@@ -2556,7 +2556,7 @@ For a specified Skill/Vocation, a Character receives an adjustment to its level.
 
 ## Adjusted Skill Base Dice Effect
 
-Adjusts the tier of the base dice of a specified Skills/Vocations Dice Pools.
+Adjusts the tier of the base dice of a specified Skills'/Vocations' Dice Pools.
 
 **Affected Skills:** The Skills/Vocations that are affected.
 
