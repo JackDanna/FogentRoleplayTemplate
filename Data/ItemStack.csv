@@ -778,16 +778,16 @@ Dagger Talisman,1,Enhanced Critical,0.2,?,"A talisman depicting a dagger and a s
 Enhances critical hits for sneak attack and Physically Incapacitated opponents.
 
 The white-garbed field surgeons come to the aid of friend and foe alike by dealing a final deadly thrust to spare them from the prolonged agony of a mortal wound. A sense of mercy is a catalyst for bloodlust."
-Fire Dragon Scale Talisman,1,Minor Fire Resistance,0.2,?,A metal talisman with a symbol evoking the image of fire on it. This Runecrafted item provides resistance to heat and fire to those that wear it.
-Fire Dragon Scale Talisman +1,1,Medium Fire Resistance,0.2,?,A metal talisman with twin symbols evoking the image of fire on it. This more powerful Runecrafted item provides substantial protection against fire and heat to those that wear it.
-Fire Dragon Scale Talisman +2,1,Major Fire Resistance,0.2,?,"A metal talisman with three symbols evoking the image of fire on it. This Runecrafted item gives its wearer nigh immunity to most common blazes, allowing its wearer to do some things like stand in fires or eat burning rods without being injured."
-Frost Dragon Scale Talisman,1,Minor Cold Resistance,0.2,?,
-Frost Dragon Scale Talisman +1,1,Medium Cold Resistance,0.2,?,
-Frost Dragon Scale Talisman +2,1,Major Cold Resistance,0.2,?,
+Fire Dragon Scale Talisman,1,Resistance: Minor Fire,0.2,?,A metal talisman with a symbol evoking the image of fire on it. This Runecrafted item provides resistance to heat and fire to those that wear it.
+Fire Dragon Scale Talisman +1,1,Resistance: Medium Fire,0.2,?,A metal talisman with twin symbols evoking the image of fire on it. This more powerful Runecrafted item provides substantial protection against fire and heat to those that wear it.
+Fire Dragon Scale Talisman +2,1,Resistance: Serious Fire,0.2,?,"A metal talisman with three symbols evoking the image of fire on it. This Runecrafted item gives its wearer nigh immunity to most common blazes, allowing its wearer to do some things like stand in fires or eat burning rods without being injured."
+Frost Dragon Scale Talisman,1,Resistance: Minor Cold,0.2,?,
+Frost Dragon Scale Talisman +1,1,Resistance: Medium Cold,0.2,?,
+Frost Dragon Scale Talisman +2,1,Resistance: Serious Cold,0.2,?,
 Great Arsenal Talisman,1,Greatly Enhanced Lift,0.2,?,"A charm that resembles a great jar overflowing with weaponry.
 
 Greatly boosts maximum equipment load."
-Great Steel Dragon Scale Talisman,1,"Extreme Hew Resistance, Extreme Slash Resistance, Extreme Bludgeon Resistance, Extreme Shockwave Resistance",0.2,?,"A larger wrought iron talisman in the shape of a greatshield with an imposing Steel Dragon emblazoned on its face. These talismans are extremely rare and expensive to make, meaning that only the upper echelons of society have access to them. Often worn by extremely wealthy merchants, royalty and even the Emperor, these powerful Runecrafted items often never see the battlefield they were intended for."
+Great Steel Dragon Scale Talisman,1,"Resistance: Fatal Hew, Resistance: Fatal Slash, Resistance: Fatal Bludgeon, Resistance: Fatal Shockwave",0.2,?,"A larger wrought iron talisman in the shape of a greatshield with an imposing Steel Dragon emblazoned on its face. These talismans are extremely rare and expensive to make, meaning that only the upper echelons of society have access to them. Often worn by extremely wealthy merchants, royalty and even the Emperor, these powerful Runecrafted items often never see the battlefield they were intended for."
 Green Turtle Talisman,1,Minorly Enhanced Endurance,0.2,?,"A talisman in the shape of a green turtle.
 
 Minorly raises stamina recovery speed.
@@ -795,20 +795,20 @@ Minorly raises stamina recovery speed.
 Turtles are known as a nutritious ingredient, symbolic of inexhaustible power.
 
 However, those who hold turtles to be wise creatures consider the practice of eating their meat to be barbarous."
-Lightning Dragon Scale Talisman,1,Minor Lightning Resistance,0.2,?,A metal talisman with a symbol evoking the image of lightning on it. This Runecrafted item provides some resistance to electricity and shocks to those that wear it.
-Lightning Dragon Scale Talisman +1,1,Medium Lightning Resistance,0.2,?,A metal talisman with two symbols evoking the image of lightning on it. This more powerful Runecrafted item provides substantial protection against electricity and shocks to those that wear it.
-Lightning Dragon Scale Talisman +2,1,Major Lightning Resistance,0.2,?,"A metal talisman with three symbols evoking the image of lightning on it. This Runecrafted item gives its wearer nigh immunity to most common shocks, allowing its wearer to do some things like be struck by lightning with low risk of being injured."
+Lightning Dragon Scale Talisman,1,Resistance: Minor Electric,0.2,?,A metal talisman with a symbol evoking the image of lightning on it. This Runecrafted item provides some resistance to electricity and shocks to those that wear it.
+Lightning Dragon Scale Talisman +1,1,Resistance: Medium Electric,0.2,?,A metal talisman with two symbols evoking the image of lightning on it. This more powerful Runecrafted item provides substantial protection against electricity and shocks to those that wear it.
+Lightning Dragon Scale Talisman +2,1,Resistance: Serious Electric,0.2,?,"A metal talisman with three symbols evoking the image of lightning on it. This Runecrafted item gives its wearer nigh immunity to most common shocks, allowing its wearer to do some things like be struck by lightning with low risk of being injured."
 Longtail Cat Talisman,1,Minorly Enhanced Dexterity,0.2,?,A brooch depicting a long-tailed cat.
-Pearl Dragon Scale Talisman,1,Minor Psychic Resistance,0.2,?,
-Pearl Dragon Scale Talisman +1,1,Medium Psychic Resistance,0.2,?,
-Pearl Dragon Scale Talisman +2,1,Major Psychic Resistance,0.2,?,
-Radiant Dragon Scale Talisman,1,Minor Radiant Resistance,0.2,?,
-Radiant Dragon Scale Talisman +1,1,Medium Radiant Resistance,0.2,?,
-Radiant Dragon Scale Talisman +2,1,Major Radiant Resistance,0.2,?,
+Pearl Dragon Scale Talisman,1,Resistance: Minor Psychic,0.2,?,
+Pearl Dragon Scale Talisman +1,1,Resistance: Medium Psychic,0.2,?,
+Pearl Dragon Scale Talisman +2,1,Resistance: Serious Psychic,0.2,?,
+Radiant Dragon Scale Talisman,1,Resistance: Minor Radiant,0.2,?,
+Radiant Dragon Scale Talisman +1,1,Resistance: Medium Radiant,0.2,?,
+Radiant Dragon Scale Talisman +2,1,Resistance: Serious Radiant,0.2,?,
 Rejuvenation Talisman,1,Enhanced Healing,0.2,?,A talisman made to enhance the healing process. A precious possession of doctors and healers.
-Steel Dragon Scale Talisman,1,"Minor Hew Resistance, Minor Slash Resistance, Minor Bludgeon Resistance, Minor Shockwave Resistance",0.2,?,"A wrought iron talisman made with the visage of a mighty Steel Dragon. While quite common among defensive Runecrafted items, it is still a boon to any common soldier or mercenary."
-Steel Dragon Scale Talisman +1,1,"Medium Hew Resistance, Medium Slash Resistance, Medium Bludgeon Resistance, Medium Shockwave Resistance",0.2,?,
-Steel Dragon Scale Talisman +2,1,"Major Hew Resistance, Major Slash Resistance, Major Bludgeon Resistance, Major Shockwave Resistance",0.2,?,
+Steel Dragon Scale Talisman,1,"Resistance: Minor Hew, Resistance: Minor Slash, Resistance: Minor Bludgeon, Resistance: Minor Shockwave",0.2,?,"A wrought iron talisman made with the visage of a mighty Steel Dragon. While quite common among defensive Runecrafted items, it is still a boon to any common soldier or mercenary."
+Steel Dragon Scale Talisman +1,1,"Resistance: Medium Hew, Resistance: Medium Slash, Resistance: Medium Bludgeon, Resistance: Medium Shockwave",0.2,?,
+Steel Dragon Scale Talisman +2,1,"Resistance: Serious Hew, Resistance: Serious Slash, Resistance: Serious Bludgeon, Resistance: Serious Shockwave",0.2,?,
 Viridian Medallion Talisman,1,Minorly Enhanced Endurance,0.2,?,A medallion with viridian inlaid.
 Viridian Medallion Talisman +1,1,Enhanced Endurance,0.2,?,A medallion with viridian inlaid.
 Viridian Medallion Talisman +2,1,Greatly Enhanced Endurance,0.2,?,A medallion with viridian inlaid.
