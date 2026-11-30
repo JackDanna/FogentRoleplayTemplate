@@ -13,9 +13,6 @@ Dual-wielded Slash Close Melee,"Daggers, shortswords, claws, etc... Can be used 
 One-handed Pierce Close Melee,"Small warpick, daggers, shortswords, claws, etc... Can be used in a Grapple.",Indefinite,Innate,One-handed,Pierce Close Melee,None,+0,+0d6,1,Melee,Swift,None,Pierce,Close Melee
 Dual-wielded Pierce Close Melee,"Small warpick, daggers, shortswords, claws, etc... Can be used in a Grapple.",Indefinite,Innate,Dual-wielded,Pierce Close Melee,None,+0,+1d6,1,Melee,Swift +1,None,Pierce,Close Melee
 ,,,,,,,,,,,,,,
-One-handed Pierce Close Melee -1,"Small warpick, daggers, shortswords, claws, etc... Can be used in a Grapple.",Indefinite,Innate,One-handed,Pierce Close Melee -1,None,-1,+0d6,1,Melee,Swift,None,Pierce,Close Melee
-Dual-wielded Pierce Close Melee -1,"Small warpick, daggers, shortswords, claws, etc... Can be used in a Grapple.",Indefinite,Innate,Dual-wielded,Pierce Close Melee -1,None,-1,+1d6,1,Melee,Swift +1,None,Pierce,Close Melee
-,,,,,,,,,,,,,,
 One-handed Bludgeon Close Melee,"Small club, crowbars, gauntlets, etc... Can be used in a Grapple.",Indefinite,Innate,One-handed,Bludgeon Close Melee,None,-1,+0d6,2,Melee,Swift,None,Bludgeon,Close Melee
 Dual-wielded Bludgeon Close Melee,"Small club, crowbars, gauntlets, etc... Can be used in a Grapple.",Indefinite,Innate,Dual-wielded,Bludgeon Close Melee,None,-1,+1d6,2,Melee,Swift +1,None,Bludgeon,Close Melee
 ,,,,,,,,,,,,,,
@@ -200,17 +197,19 @@ Dual-wielded Slash Close Melee +5,"Daggers, shortswords, claws, etc... Can be us
 Dual-wielded Slash Close Melee +9,"Daggers, shortswords, claws, etc... Can be used in a Grapple.",Indefinite,Innate,Dual-wielded,Slash Close Melee,None,+9,+1d6,0,Melee,Swift +1,None,Slash,Close Melee
 ,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,
+One-handed Pierce Close Melee -1,"Small warpick, daggers, shortswords, claws, etc... Can be used in a Grapple.",Indefinite,Innate,One-handed,Pierce Close Melee,None,-1,+0d6,1,Melee,Swift,None,Pierce,Close Melee
 One-handed Pierce Close Melee +3,"Small warpick, daggers, shortswords, claws, etc... Can be used in a Grapple.",Indefinite,Innate,One-handed,Pierce Close Melee,None,+3,+0d6,1,Melee,Swift,None,Pierce,Close Melee
 One-handed Pierce Close Melee +5,"Small warpick, daggers, shortswords, claws, etc... Can be used in a Grapple.",Indefinite,Innate,One-handed,Pierce Close Melee,None,+5,+0d6,1,Melee,Swift,None,Pierce,Close Melee
 One-handed Pierce Close Melee +9,"Small warpick, daggers, shortswords, claws, etc... Can be used in a Grapple.",Indefinite,Innate,One-handed,Pierce Close Melee,None,+9,+0d6,1,Melee,Swift,None,Pierce,Close Melee
 ,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,
+Dual-wielded Pierce Close Melee -1,"Small warpick, daggers, shortswords, claws, etc... Can be used in a Grapple.",Indefinite,Innate,Dual-wielded,Pierce Close Melee,None,-1,+1d6,1,Melee,Swift +1,None,Pierce,Close Melee
 Dual-wielded Pierce Close Melee +3,"Small warpick, daggers, shortswords, claws, etc... Can be used in a Grapple.",Indefinite,Innate,Dual-wielded,Pierce Close Melee,None,+3,+1d6,1,Melee,Swift +1,None,Pierce,Close Melee
 Dual-wielded Pierce Close Melee +5,"Small warpick, daggers, shortswords, claws, etc... Can be used in a Grapple.",Indefinite,Innate,Dual-wielded,Pierce Close Melee,None,+5,+1d6,1,Melee,Swift +1,None,Pierce,Close Melee
 Dual-wielded Pierce Close Melee +9,"Small warpick, daggers, shortswords, claws, etc... Can be used in a Grapple.",Indefinite,Innate,Dual-wielded,Pierce Close Melee,None,+9,+1d6,1,Melee,Swift +1,None,Pierce,Close Melee
 ,,,,,,,,,,,,,,
-One-handed Bludgeon Close Melee +1,"Small club, crowbars, gauntlets, etc... Can be used in a Grapple.",Indefinite,Innate,One-handed,Bludgeon Close Melee +1,None,+0,+0d6,2,Melee,Swift,None,Bludgeon,Close Melee
-Dual-wielded Bludgeon Close Melee +1,"Small club, crowbars, gauntlets, etc... Can be used in a Grapple.",Indefinite,Innate,Dual-wielded,Bludgeon Close Melee +1,None,+0,+1d6,2,Melee,Swift +1,None,Bludgeon,Close Melee
+One-handed Bludgeon Close Melee +1,"Small club, crowbars, gauntlets, etc... Can be used in a Grapple.",Indefinite,Innate,One-handed,Bludgeon Close Melee,None,+0,+0d6,2,Melee,Swift,None,Bludgeon,Close Melee
+Dual-wielded Bludgeon Close Melee +1,"Small club, crowbars, gauntlets, etc... Can be used in a Grapple.",Indefinite,Innate,Dual-wielded,Bludgeon Close Melee,None,+0,+1d6,2,Melee,Swift +1,None,Bludgeon,Close Melee
 ,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,
