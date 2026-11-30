@@ -405,7 +405,7 @@ Vocations represent a character's job, class, or life path. A Player should chec
 
 **Name:** The name of the Vocation.
 
-**Governing Attributes:** The Attributes that govern the Vocation in question. A Vocation can have one or many Governing Attributes that logically would govern it. Determining what Governing Attributes a Vocational Skill will have is ultimately up to the Narrator. In general, if it is logical that some change to an Attribute would meaningfully benefit/hurt the Vocation in question, then it should be added.
+**Governing Attributes:** The Attributes that govern the Vocation in question. A Vocation can have one or many Governing Attributes that logically would govern it. Determining what Governing Attributes a Vocation will have is ultimately up to the Narrator. In general, if it is logical that some change to an Attribute would meaningfully benefit/hurt the Vocation in question, then it should be added.
 
 **Vocational Skills:** These are the Vocational Skills that this Vocation enable the use of.
 
