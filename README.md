@@ -2990,7 +2990,7 @@ The player characters are the main characters and main characters interact with 
 
 This is an optional rule for settings where the durability of one's equipment has narrative significance. Using item durability is a great way to increase immersion (such as having to go to a blacksmith or learn to repair their gear) and challenge your players. However, for players who want a more casual experience, item durability can be disregarded.
 
-With these rules, all weapons, armor, and spellcasting focuses now have durability. Whatever the Base Dice associated with that item determines how much durability it has. When an item's durability falls, each time your item's durability falls to the lower tier's max durability, that lower tier's base dice are used instead. For instance, if a character had a "Legendary" Base Dice sword with only 23 durability remaining they would be rolling the "Superior" Base Dice or "1d10, 2d8".
+With these rules, all weapons, armor, and spellcasting focuses now have durability. Whatever the Base Dice associated with that item determines how much durability it has. When an item's durability falls, each time your item's durability falls to the lower tier's max durability, that lower tier's base dice are used instead. For instance, if a character had a "Legendary" Base Dice sword with only 23 durability remaining they would be rolling the "Superior" Base Dice or "1d10, 2d8". An item whose durability reaches 0 is destroyed and can no longer be used.
 
 A weapon's Durability decreases by 1 whenever a weapon is used to attempt to inflict an injury level.
 
