@@ -1829,11 +1829,11 @@ Any wins over the defender's Evasion Roll wins count as Victory Levels for the a
 
 ## Combat Rounds
 
-Combat is run in a Round-by-Round format. A Combat Round covers a brief period of time, which can be thought of roughly 10 seconds of in game time.
+Combat is run in a Round-by-Round format. A Combat Round covers a brief period of time, which can be thought of as roughly 10 seconds of in-game time.
 
 All the actions taken by characters are considered to be happening simultaneously within the time narratively represented by the Combat Round.
 
-To make sense of this potential chaos, first a Turn Order is determined which will last for the entire Combat. Then, for each Combat Round will be separated into a Declaration Phase and an Action Phase.
+To make sense of this potential chaos, first a Turn Order is determined which will last for the entire Combat. Then, each Combat Round will be separated into a Declaration Phase and an Action Phase.
 
 ### Turn Order
 
@@ -1845,9 +1845,9 @@ Starting from the bottom of Turn Order, characters declare what they are doing d
 
 Once a character has declared what actions they are performing during their Declaration Phase, they are locked into performing that action in this Combat Round.
 
-Before higher Turn Order characters declare they are able to listen to the declarations of lower Turn Order characters. This allows higher Turn Order characters to declare actions that will either counter or complement the declared actions of lower Turn Order characters.
+Before higher Turn Order characters declare, they are able to listen to the declarations of lower Turn Order characters. This allows higher Turn Order characters to declare actions that will either counter or complement the declared actions of lower Turn Order characters.
 
-That might seem odd as you could think characters with higher Turn Order should get to act first, but this is the Declaration Phase, no actions have happened yet. Players who declare LATER hold the upper hand in combat. This means that characters with the highest Turn Order can react to what their opponents/allies are going to do.
+That might seem odd as you could think characters with higher Turn Order should get to act first, but this is the Declaration Phase; no actions have happened yet. Players who declare LATER hold the upper hand in combat. This means that characters with the highest Turn Order can react to what their opponents/allies are going to do.
 
 #### Standard Combat Actions
 
@@ -1859,7 +1859,7 @@ Within a Combat Round a character can declare all of the following actions withi
 
 #### Non-Standard Combat Actions
 
-Additionally, a character can declare actions as part of a Combat Round not explicitly covered by the Standard Combat Actions. These actions oftentimes require a Skill Check mid combat to determine if they succeeded. Whether these Non-Standard Combat Actions are able to be performed within the time confines of a Combat Round and in addition to the other actions the character might be declaring is up to the Narrator. Often, the Narrator can allow these actions to be attempted but can give some penalty to the Combat Roll's Uses Per Round or to Movement Speed to reflect how valuable time is being lost.
+Additionally, a character can declare actions as part of a Combat Round not explicitly covered by the Standard Combat Actions. These actions oftentimes require a Skill Check mid-combat to determine if they succeeded. Whether these Non-Standard Combat Actions are able to be performed within the time confines of a Combat Round and in addition to the other actions the character might be declaring is up to the Narrator. Often, the Narrator can allow these actions to be attempted but can give some penalty to the Combat Roll's Uses Per Round or to Movement Speed to reflect how valuable time is being lost.
 
 Examples:
 
@@ -1870,9 +1870,9 @@ Examples:
 
 #### Action Phase
 
-Once all characters have declared their actions, start with the actions of the highest Turn Order character. Then work down the Turn Order until everyone's declared action have been dealt with.
+Once all characters have declared their actions, start with the actions of the highest Turn Order character. Then work down the Turn Order until everyone's declared actions have been dealt with.
 
-Though actions are happening simultaneously within a Combat Round, it's sometimes important to know which attack/actions happens before another, or who managed to perform their action a little bit faster than another. In these situations, characters with a higher Turn Order will always act first.
+Though actions are happening simultaneously within a Combat Round, it's sometimes important to know which attacks/actions happen before another, or who managed to perform their action a little bit faster than another. In these situations, characters with a higher Turn Order will always act first.
 
 At the beginning of the Action Phase, all players can roll their Dice Pools for the actions they expect to take that round, such as Combat Rolls. This is to help combat move efficiently.
 
@@ -1936,9 +1936,9 @@ The Archer declares he is going to shoot the Rogue with his bow as he uses his M
 
 The Rogue declares he is going to close the distance, attack with his knife, and stay close to the Archer. If the Rogue pulls this off, it will be disadvantageous for the Archer since melee versus ranged combat in close quarters favors melee attacks.
 
-Since the Rogue has 5 ft more Dexterity Movement Speed, he can move those 5 feet before the archer can loose the arrow, closing the distance. With 10 feet between the Rogue and the Archer, the arrow is shot. The Rogue must now try and dodge the arrow, before he can attack, possibly proving fatal.
+Since the Rogue has 5 ft more Dexterity Movement Speed, he can move those 5 feet before the archer can loose the arrow, closing the distance. With 10 feet between the Rogue and the Archer, the arrow is shot. The Rogue must now try to dodge the arrow before he can attack, possibly proving fatal.
 
-The Archer is then able to flee backward. Assuming he has the same or greater remaining movement speed than the possibly injured Rogue, the Archer can keep the 10 feet of distance between him and the rogue, never getting stabbed.
+The Archer is then able to flee backward. Assuming he has the same as or greater remaining movement speed than the possibly injured Rogue, the Archer can keep the 10 feet of distance between him and the rogue, never getting stabbed.
 
 **Example 3:**
 
@@ -1950,9 +1950,9 @@ The Knight declares he is going to move forward out of the mud and swing on the 
 
 The Rogue declares he is going to close the distance before the Knight moves out of the mud and try to stab the Knight.
 
-Since the Rogue has a higher Dexterity Movement Speeds, he can move 5 feet with his Dexterity Movement Speed before the Knight can move, closing the gap.
+Since the Rogue has a higher Dexterity Movement Speed, he can move 5 feet with his Dexterity Movement Speed before the Knight can move, closing the gap.
 
-Since the Knight already had his sword ready to go, combat rolls will be made, but the Knight will do so while having to deal with the disadvantageous position being in slippery mud.
+Since the Knight already had his sword ready to go, combat rolls will be made, but the Knight will do so while having to deal with the disadvantageous position of being in slippery mud.
 
 ### Athletics Movement Speed
 
@@ -1960,7 +1960,7 @@ Athletics Movement Speed is the second portion of a character's movement and rep
 
 Athletics Movement Speed should always make up a far greater amount of your Total Movement Speed as compared to Dexterity Movement Speed. Even though characters with higher Dexterity Movement Speed might be quicker to initially move, there is nothing to prevent a high Athletics Movement Speed character from running them down.
 
-Unlike Dexterity Speed, where the character with the greater speed can move before the other character, for Athletics Movement Speed both characters start moving at the same time.
+Unlike Dexterity Movement Speed, where the character with the greater speed can move before the other character, for Athletics Movement Speed both characters start moving at the same time.
 
 ### Total Movement Speed
 
@@ -1970,7 +1970,7 @@ Total Movement Speed is the combination of a character's Dexterity and Athletics
 
 Whenever a character needs to use multiple movement speeds in a round, calculate what percentage of their movement they've used that round for their initial movement, with the remainder percent being used for another movement speed.
 
-For example, if a character has 30 feet of "Terrestrial" and 15 feet of "Climb Combat Speed". The character walks 15 feet up to a climbable rock face. They've used 50% (15/30 = 0.5) of their movement speed, leaving them 50% of their climb combat speed. 50% of 15 feet is 7.5 feet. Therefore the character can climb 7.5 feet up the rock face.
+For example, say a character has 30 feet of "Terrestrial" and 15 feet of "Climb" Movement Speed. The character walks 15 feet up to a climbable rock face. They've used 50% (15/30 = 0.5) of their movement speed, leaving them 50% of their Climb Movement Speed. 50% of 15 feet is 7.5 feet. Therefore the character can climb 7.5 feet up the rock face.
 
 ### Mounted Movement Speed
 
@@ -1978,19 +1978,19 @@ The rider's Dexterity dice pool size is used for the mount's Dexterity Movement 
 
 ## Healing Effects
 
-Since Injuries work on a narrative severity scale, so does the healing that can be performed. These could come from Magic or science-based medicine.
+Since Injuries work on a narrative severity scale, so does the healing that can be performed. These could come from magic or science-based medicine.
 
 |              Name               |                                                                                                           Description                                                                                                            |   Duration    |  Source   |
 | :-----------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :-----------: | :-------: |
-|         Gradual Healing         |                                                                       Minor injuries heal in 1 day, others are downgraded in following days if maintained.                                                                       |  Indefinite   | Treatment |
-|      Minor Healing Factor       |                            Minor injuries heal in a short rest. Medium injuries heal during a long rest. A stabilized Serious injuries heal over a 24 hour rest. Cannot effect higher tier injuries.                             |   24 hours    | Treatment |
-| Continuous Minor Healing Factor |                            Minor injuries heal in a short rest. Medium injuries heal during a long rest. A stabilized Serious injuries heal over a 24 hour rest. Cannot effect higher tier injuries.                             |  Indefinite   | Treatment |
+|         Gradual Healing         |                                                                       Minor injuries heal in 1 day; others are downgraded in following days if maintained.                                                                       |  Indefinite   | Treatment |
+|      Minor Healing Factor       |                             Minor injuries heal in a short rest. Medium injuries heal during a long rest. Stabilized Serious injuries heal over a 24-hour rest. Cannot affect higher tier injuries.                              |   24 hours    | Treatment |
+| Continuous Minor Healing Factor |                             Minor injuries heal in a short rest. Medium injuries heal during a long rest. Stabilized Serious injuries heal over a 24-hour rest. Cannot affect higher tier injuries.                              |  Indefinite   | Treatment |
 |                                 |                                                                                                                                                                                                                                  |               |           |
 |           Minor Heal            |                              Removes a minor injury. For a higher tier injury, reduce the dice penalty of the injury by 1. Injury remains at its current tier. Further minor heals have no effect.                               | Instantaneous | Treatment |
 |           Medium Heal           |                        Removes a medium or lesser injury. For a higher tier injury, reduce the dice penalty of the injury by 2. Injury remains at its current tier. Further medium healing has no effect.                        | Instantaneous | Treatment |
 |          Serious Heal           |                       Removes a serious or lesser injury. For a higher tier injury, reduce the dice penalty of the injury by 3. Injury remains at its current tier. Further serious healing has no effect.                       | Instantaneous | Treatment |
 |           Fatal Heal            |                                                              Removes a Fatal or lesser injury. Can be used to reattach limbs as long as the limb is not destroyed.                                                               | Instantaneous | Treatment |
-|          Revival Heal           | Return a dead character to life with a serious injury. Can only be performed within minutes of death. For living characters, it completely heals all injuries, regrowing body parts, and returning the body to peak performance. | Instantaneous | Treatment |
+|          Revival Heal           |  Returns a dead character to life with a serious injury. Can only be performed within minutes of death. For living characters, it completely heals all injuries, regrows body parts, and returns the body to peak performance.   | Instantaneous | Treatment |
 
 ## Skill Check Effect
 
