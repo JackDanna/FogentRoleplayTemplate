@@ -6,7 +6,7 @@
 
 Fogent Roleplay is an open-source TTRPG (Tabletop Roleplay Game) intended to remove the cumbersome and unneeded complexity common in many TTRPGs while not sacrificing emergent/tactical gameplay. It acts as the foundation and narrative engine for your game. If you love simplicity, flexibility, and a focus on the narrative, but also love tactical battle map combat, magic items, rewarding character progression, and cool loot, then you are in the right place.
 
-What makes Fogent Roleplay different than other popular Tabletop Roleplay Games:
+What makes Fogent Roleplay different from other popular Tabletop Roleplay Games:
 
 - **Narrative Focused:** Most TTRPGs feel very different in and out of combat, with non-combat roleplay having great narrative flow where player characters can attempt almost anything, but once combat is entered it feels more like a video game where characters can only perform the exact actions as described in the rules. Fogent Roleplay elegantly handles combat within the narrative flow while still having balanced/tactical combat. Combat in Fogent Roleplay feels more like an awesome fight scene in a movie, rather than video game characters hitting each other until they reach 0 HP.
 - **Offloading Complexity to the Narrative:** The rules are purposefully built to offload as much complexity to the narrative as possible. Instead of every rule complexity/edge case turning into a legal battle between the players and the Narrator, it just becomes a discussion about what would narratively make sense. Therefore, what is best for your character mechanically, what logically makes sense in the context of the setting, and what is most narratively satisfying are the same thing in Fogent Roleplay!
@@ -14,7 +14,7 @@ What makes Fogent Roleplay different than other popular Tabletop Roleplay Games:
 - **Simple, Elegant, and Intuitive Rules:** While other TTRPGs require multiple books' worth of rules to play, by contrast, Fogent Roleplay has just one concise document for all of the core rules, much of which consists of examples. This makes Fogent Roleplay extremely easy for new Players/Narrators to pick up. It is very common to spend 10–15 minutes explaining the core rules from a macro level before diving into the game/story, as playing is the best way to learn.
 - **Setting Agnostic:** Fogent Roleplay and its rules aren't tied to any setting. It is designed from the ground up to easily run games in existing settings or in brand-new ones you create. This way, your group can learn one system to play in various settings such as medieval fantasy, cyberpunk, galactic warfare, survival horror, etc. This makes Fogent Roleplay great for world builders and authors looking to collaboratively create/reveal their setting.
 
-What makes Fogent Roleplay different than Cogent Roleplay:
+What makes Fogent Roleplay different from Cogent Roleplay:
 
 * **Innovation:** Whether it be rebalanced Core Skills, reworked Vocations, rebalanced weapons, an Advantage/Disadvantage system, rebalanced Destiny Point rules, automated character sheet support, etc. Fogent Roleplay has taken the best ideas of Cogent Roleplay to their logical conclusions while embracing innovation.
 * **Tactical Battle Map Combat:** Fogent Roleplay has rules to be run on a battle map. This allows for awesome tactical fight scenes where a character's positioning and surrounding environment factor into combat. While Fogent Roleplay combat can be run in the theater of the mind, it works even better on a battle map.
@@ -171,12 +171,12 @@ Link to Cogent Roleplay Website: [https://cogentroleplay.com/](https://cogentrol
       - [Bow/Crossbow Weapon Skill Transfer](#bowcrossbow-weapon-skill-transfer)
       - [Guns](#guns)
       - [Respeccing Combat Skills](#respeccing-combat-skills)
-- [Variant Rule](#variant-rule)
+- [Variant Rules](#variant-rules)
     - [Rounding Range to work on battle map](#rounding-range-to-work-on-battle-map)
     - [5 Summed injury dice causes Incapacitated](#5-summed-injury-dice-causes-incapacitated)
     - [Skill Specialty](#skill-specialty)
     - [Turn Order not based on Dexterity](#turn-order-not-based-on-dexterity)
-    - [Step 0: Javk Wick's character creation house rules (Optional)](#step-0-javk-wicks-character-creation-house-rules-optional)
+    - [Javk Wick's Character Creation House Rules](#javk-wicks-character-creation-house-rules)
       - [Player Characters can't start evil](#player-characters-cant-start-evil)
       - [No joke Player Characters](#no-joke-player-characters)
       - [No loner Player Characters](#no-loner-player-characters)
@@ -570,27 +570,27 @@ Two characters are in combat and roll their dice pools versus one another. Each 
 
 **Combat example 2:**
 
-A rogue and a knight are fighting each other in combat. The rogue wants to use the dim light of the room to get around the knight and sneak attack him. The rogue rolls stealth and the knight rolls perception. They both get 2 wins. The contested check is a stalemate and the rogue is not able to enter into stealth. Looks like he'll have to fight him without the aid of the shadows this round.
+A rogue and a knight are fighting each other in combat. The rogue wants to use the dim light of the room to get around the knight and sneak attack him. The rogue rolls Stealth and the knight rolls Perception. They both get 2 wins. The contested check is a stalemate and the rogue is not able to enter into stealth. Looks like he'll have to fight him without the aid of the shadows this round.
 
 **Combat example 3:**
 
-A rogue and a knight are fighting each other in combat. The rogue has already used the dim light of the room to successfully hide behind some crates last round. The knight declares he is trying to find the rogue on his turn and attack him. The rogue rolls stealth and the knight rolls perception. They both get 2 wins. The contested check is a stalemate and the rogue remains hidden. The rogue uses his stealth to sneak attack the knight.
+A rogue and a knight are fighting each other in combat. The rogue has already used the dim light of the room to successfully hide behind some crates last round. The knight declares he is trying to find the rogue on his turn and attack him. The rogue rolls Stealth and the knight rolls Perception. They both get 2 wins. The contested check is a stalemate and the rogue remains hidden. The rogue uses his stealth to sneak attack the knight.
 
 **Non-combat example:**
 
-Outside of combat, a rogue is trying to sneak up on a knight. The rogue rolls stealth and the knight rolls perception. They both get 2 wins. The knight thinks to himself that maybe it was just the wind as he peers into the darkness. The rogue holds his breath, heart pounding as he tries to remain motionless. They re-roll to determine a clear winner.
+Outside of combat, a rogue is trying to sneak up on a knight. The rogue rolls Stealth and the knight rolls Perception. They both get 2 wins. The knight thinks to himself that maybe it was just the wind as he peers into the darkness. The rogue holds his breath, heart pounding as he tries to remain motionless. They re-roll to determine a clear winner.
 
 ## Advantage and Disadvantage
 
 Advantage and Disadvantage represent circumstances that favor or disfavor a character, resulting in better or worse odds of achieving wins on a Dice Pool roll.
 
-**Advantage** is gained when circumstance favors a character. For any dice rolled, 3's count as wins for that roll.
+**Advantage** is gained when circumstance favors a character. For any dice rolled, 3s count as wins for that roll.
 
-**Disadvantage** is gained when circumstance disfavors a character. For any dice rolled, 4's count as failures for that roll.
+**Disadvantage** is gained when circumstance disfavors a character. For any dice rolled, 4s count as failures for that roll.
 
 **Super Advantage** is gained under very specific conditions when the stars have aligned for a character. For any dice rolled, 3s and 2s count as wins for that roll.
 
-**Super Disadvantage** is gained under very specific conditions when a character has truly drawn the short straw. For any dice rolled, 4's and 5's count as failures for that roll.
+**Super Disadvantage** is gained under very specific conditions when a character has truly drawn the short straw. For any dice rolled, 4s and 5s count as failures for that roll.
 
 Super Advantage/Disadvantage completely overrides Advantage and Disadvantage on any roll.
 
@@ -2936,7 +2936,7 @@ Since certain weapon sizes provide more combat skill transfer than others, it is
 
 For example, a character has just been given 1 skill point to spend and has a level 3 in Close Melee. They wish to invest their skill point into the Medium Melee skill to try a new magic sword they found. Since they have a 3 in Close Melee already, by the Weapon Combat Skill Transfer rules they have a level 2 in Medium Melee. If they were to invest their skill point into Medium Melee to bring it to level 3, they would technically be wasting skill points. Had they invested their 3 Close Melee skill points into Medium Melee from the start, then with the unspent skill point they'd have a level 4 in Medium Melee, which would also give them a level 3 in Close Melee. Instead of wasting skill points, they can take the 3 skill points from Close Melee and the 1 unspent skill point and spend them on bringing Medium Melee to level 4. Since having a level 4 in Medium Melee gives a level 3 in Close Melee, nothing has changed in Close Melee.
 
-# Variant Rule
+## Variant Rules
 
 These are optional rules that aren't required and are up to the Narrator if they will be used.
 
@@ -2960,7 +2960,7 @@ Once a skill's Dice Pool is equal to or greater than 8 dice you are considered a
 
 If multiple characters have the same RFX level, they each roll a D20, where the highest resulting roll gets to be higher in turn order and declare later for the rest of the combat encounter.
 
-### Step 0: Javk Wick's character creation house rules (Optional)
+### Javk Wick's Character Creation House Rules
 
 Howdy all, this is Javk Wick. Here are some house rules for character creation that I implement in almost all of my campaigns, especially with brand new players. They've served me very well and I'd highly encourage you to use them to avoid common pitfalls.
 
