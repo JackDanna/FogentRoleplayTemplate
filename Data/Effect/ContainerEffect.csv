@@ -5,5 +5,5 @@ Name,Description,Duration,Source,OptionalWeightCapacity,OptionalVolumeCapacity,W
 30 lb container,"30 lbs weight capacity and 1 ft^3 volume, such as a Backpack.",Indefinite,Innate,30,1,FALSE
 12 lb container,"12 lbs weight capacity and 0.4 ft^3 volume, such as a Satchel.",Indefinite,Innate,12,0.4,FALSE
 6 lb container,"6 lbs weight capacity and 0.2 ft^3 volume, such as a Pouch.",Indefinite,Innate,6,0.2,FALSE
-Equipment,"Represents items a character has on their person in an easy-to-reach placement or that are being worn. This generally covers things needed in combat such as weapons, armor, quivers/arrows, potions, etc...",Indefinite,Innate,None,None,FALSE
+Equipment,"Represents items a character has on their person in an easy-to-reach placement or that are being worn. This generally covers things needed in combat such as weapons, armor, quivers/arrows, potions, etc.",Indefinite,Innate,None,None,FALSE
 Off Person Stash,"A stash of items. For practical purposes, unlimited weight capacity and volume.",Indefinite,Storage Location: ?,None,None,TRUE
