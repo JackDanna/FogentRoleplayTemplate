@@ -5,7 +5,7 @@ Rogue,"RFX, INT","Hand Crossbow, Light Crossbow, Heavy Crossbow, Light Bow, Heav
 Wizard,"RFX, INT","Body Magic, Fire Magic, Water Magic, Electricity Magic, Earth Magic, Air Magic, Cold Magic, Nature Magic, Poison Magic, Soul Magic, Light Magic, Shadow Magic, Mind Magic, Magnetic Magic, Sound Magic, Blood Magic, Acid Magic, Time Magic, Teleport Magic, Force Magic, Arcane Knowledge","A scholar of the arcane arts, wielding powerful spells."
 Druid,"RFX, INT, CHA","Shapeshifting Druidcraft, Fire Druidcraft, Water Druidcraft, Lightning Druidcraft, Earth Druidcraft, Air Druidcraft, Cold Druidcraft, Plant Druidcraft, Solar Druidcraft, Lunar Druidcraft, Thunder Druidcraft","A mystical wielder of nature’s power, shaping the world through primal magic."
 ,,,
-Smith,"STR, RFX, INT",Smithing,"A craftsman who shapes raw materials into weapons, armor, and tools"
+Smith,"STR, RFX, INT","Smithing, Repair","A craftsman who shapes raw materials into weapons, armor, and tools"
 Scholar,"INT, CHA","Performance, Homesteading, Drawing",A learned mind devoted to uncovering knowledge and truth.
 Merchant,"INT, CHA",Barter,A shrewd negotiator and trader.
 ,,,

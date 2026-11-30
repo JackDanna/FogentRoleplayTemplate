@@ -33,6 +33,7 @@ Pickpocketing,"RFX, INT, CHA",The art of stealthily lifting items from a person 
 Infiltration Knowledge,INT,Expertise in planning and executing covert entry into secure areas.
 Barter,"INT, CHA",Covers acts related to bartering
 Smithing,"STR, RFX, INT","Covers acts related to smithing, forging, etc..."
+Repair,"RFX, INT",Covers activities related to repairing and maintaining equipment.
 Arcane Knowledge,INT,Knowledge related to the arcane and magic.
 Performance,"RFX, INT, CHA",Covers acts related to performance.
 Homesteading,"RFX, INT","Covers acts related to cooking, cleaning, etc..."
