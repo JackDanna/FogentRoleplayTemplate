@@ -577,7 +577,7 @@ A rogue and a knight are fighting each other in combat. The rogue has already us
 
 **Non-combat example:**
 
-Outside of combat, a rogue is trying to sneak up on a knight. The rogue rolls stealth and the knight rolls perception. They both get 2 wins. The guard thinks to himself that maybe it was just the wind as he peers into the darkness. The rogue holds his breath, heart pounding as he tries to remain motionless. They re-roll to determine a clear winner.
+Outside of combat, a rogue is trying to sneak up on a knight. The rogue rolls stealth and the knight rolls perception. They both get 2 wins. The knight thinks to himself that maybe it was just the wind as he peers into the darkness. The rogue holds his breath, heart pounding as he tries to remain motionless. They re-roll to determine a clear winner.
 
 ## Advantage and Disadvantage
 
