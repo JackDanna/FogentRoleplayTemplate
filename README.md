@@ -1859,7 +1859,7 @@ Within a Combat Round a character can declare all of the following actions withi
 
 #### Non-Standard Combat Actions
 
-Additionally, a character can declare actions as part of a Combat Round not explicitly covered by the Standard Combat Actions. These actions oftentimes require a Skill Check mid-combat to determine if they succeeded. Whether these Non-Standard Combat Actions are able to be performed within the time confines of a Combat Round and in addition to the other actions the character might be declaring is up to the Narrator. Often, the Narrator can allow these actions to be attempted but can give some penalty to the Combat Roll's Uses Per Round or to Movement Speed to reflect how valuable time is being lost.
+Additionally, a character can declare actions as part of a Combat Round not explicitly covered by the Standard Combat Actions. These actions oftentimes require a Skill Check mid-combat to determine if they succeeded. Whether these Non-Standard Combat Actions are able to be performed within the time confines of a Combat Round and in addition to the other actions the character might be declaring is up to the Narrator. Often, the Narrator can allow these actions to be attempted but can give some penalty to the Combat Roll's Uses Per Round or to Movement Speed to reflect the valuable time being spent.
 
 Examples:
 
