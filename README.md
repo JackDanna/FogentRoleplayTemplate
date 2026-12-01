@@ -1996,11 +1996,11 @@ Since Injuries work on a narrative severity scale, so does the healing that can 
 
 These are literally just skill checks. This way, if there is a use of one of a character's skills that a Player Character or Narrator wants to remember, they have an easy way to keep track of it.
 
-**Performance Time:**
+**Performance Time:** Roughly how long the skill check takes to perform (e.g. ~seconds, 1 hour).
 
-**Skill Name:**
+**Governing Skill Name:** The Skill whose Dice Pool is rolled for the check.
 
-**Challenge Level:**
+**Challenge Level:** The Challenge Level the check must meet or exceed.
 
 **Optional Ranges:** The Ranges the action can be performed at. See the Range rules for more details.
 
