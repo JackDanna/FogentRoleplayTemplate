@@ -1914,17 +1914,17 @@ Dexterity Movement Speed can be used to resolve circumstances when it is unclear
 
 **Example 1:**
 
-A Rogue with a dagger is trying to close the distance on an archer who is 5 feet away.
+A Rogue with a dagger is trying to close the distance on an Archer who is 5 feet away.
 
 Their respective Dexterity Movement Speeds are 15 ft for the Rogue and 10 ft for the Archer.
 
-The Archer declares he is going to shoot the Rogue with his bow as he uses his Movement Speed to stay out of range of the knife.
+The Archer declares he is going to shoot the Rogue with his bow as he uses his Movement Speed to stay out of range of the dagger.
 
-The rogue declares he is going to close the distance, attack with the knife, and stay on the archer. If the Rogue pulls this off, it will be disadvantageous for the archer since melee versus ranged combat in close quarters favors melee attacks.
+The Rogue declares he is going to close the distance, attack with the dagger, and stay on the Archer. If the Rogue pulls this off, it will be disadvantageous for the Archer since melee versus ranged combat in close quarters favors melee attacks.
 
-Since the Rogue has 5 ft more Dexterity Movement Speed, he can move those 5 feet before the archer can loose the arrow, closing the distance. Now they will make combat rolls versus one another, with the Archer being at a clear disadvantage.
+Since the Rogue has 5 ft more Dexterity Movement Speed, he can move those 5 feet before the Archer can loose the arrow, closing the distance. Now they will make combat rolls versus one another, with the Archer being at a clear disadvantage.
 
-The Archer, now likely wounded from the Rogue's knife, tries to use the rest of his Movement Speed to stay out of range from the Rogue's knife. Assuming the Rogue has the same or greater remaining movement speed as the Archer, the Rogue stays on the Archer and the gap is 0 feet, ready to stab him again next round.
+The Archer, now likely wounded from the Rogue's dagger, tries to use the rest of his Movement Speed to stay out of range from the Rogue's dagger. Assuming the Rogue has the same or greater remaining movement speed as the Archer, the Rogue stays on the Archer and the gap is 0 feet, ready to stab him again next round.
 
 **Example 2:**
 
@@ -1932,13 +1932,13 @@ A Rogue with a dagger is trying to close the distance on an Archer who is 15 fee
 
 Their respective Dexterity Movement Speeds are 15 ft for the Rogue and 10 ft for the Archer.
 
-The Archer declares he is going to shoot the Rogue with his bow as he uses his Movement Speed to stay out of range of the knife.
+The Archer declares he is going to shoot the Rogue with his bow as he uses his Movement Speed to stay out of range of the dagger.
 
-The Rogue declares he is going to close the distance, attack with his knife, and stay close to the Archer. If the Rogue pulls this off, it will be disadvantageous for the Archer since melee versus ranged combat in close quarters favors melee attacks.
+The Rogue declares he is going to close the distance, attack with his dagger, and stay close to the Archer. If the Rogue pulls this off, it will be disadvantageous for the Archer since melee versus ranged combat in close quarters favors melee attacks.
 
-Since the Rogue has 5 ft more Dexterity Movement Speed, he can move those 5 feet before the archer can loose the arrow, closing the distance. With 10 feet between the Rogue and the Archer, the arrow is shot. The Rogue must now try to dodge the arrow before he can attack, possibly proving fatal.
+Since the Rogue has 5 ft more Dexterity Movement Speed, he can move those 5 feet before the Archer can loose the arrow, closing the distance. With 10 feet between the Rogue and the Archer, the arrow is shot. The Rogue must now try to dodge the arrow before he can attack, possibly proving fatal.
 
-The Archer is then able to flee backward. Assuming he has the same as or greater remaining movement speed than the possibly injured Rogue, the Archer can keep the 10 feet of distance between him and the rogue, never getting stabbed.
+The Archer is then able to flee backward. Assuming he has the same as or greater remaining movement speed than the possibly injured Rogue, the Archer can keep the 10 feet of distance between him and the Rogue, never getting stabbed.
 
 **Example 3:**
 
