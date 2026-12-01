@@ -62,7 +62,7 @@ Resource Pool: Bodkin Heavy Bolts,Ammunition for Combat Rolls.,Indefinite,Innate
 ,,,,,,,
 Resource Pool: Poison Blowgun Darts,Ammunition for Combat Rolls.,Indefinite,Innate,Poison Blowgun Dart,20,None,TRUE
 ,,,,,,,
-Resource Pool: Standard Sling Bullets,Ammunition for Combat Rolls.,Indefinite,Innate,Sling Bullet,50,None,TRUE
+Resource Pool: Standard Sling Bullets,Ammunition for Combat Rolls.,Indefinite,Innate,Standard Sling Bullet,50,None,TRUE
 ,,,,,,,
 Resource Pool: Muzzleloading Pistol Cartridges,Ammunition for Combat Rolls.,Indefinite,Innate,Muzzleloading Pistol Cartridge,20,None,TRUE
 ,,,,,,,
@@ -100,6 +100,7 @@ Resource Pool: Thrown Pierce Close Melee +5,Resources representing how many thro
 Resource Pool: Thrown Bludgeon Close Melee +1,Resources representing how many throwing combat rolls that can be performed.,Indefinite,Innate,Thrown Bludgeon Close Melee +1,1,None,TRUE
 Resource Pool: Thrown Medium Spear +3,Resources representing how many throwing combat rolls that can be performed.,Indefinite,Innate,Thrown Medium Spear +3,1,None,TRUE
 Resource Pool: Thrown Medium Spear +7,Resources representing how many throwing combat rolls that can be performed.,Indefinite,Innate,Thrown Medium Spear +7,1,None,TRUE
+Resource Pool: Thrown Large Spear +1,Resources representing how many throwing combat rolls that can be performed.,Indefinite,Innate,Thrown Large Spear +1,1,None,TRUE
 Resource Pool: Thrown Large Spear +3,Resources representing how many throwing combat rolls that can be performed.,Indefinite,Innate,Thrown Large Spear +3,1,None,TRUE
 Resource Pool: Thrown Large Spear +7,Resources representing how many throwing combat rolls that can be performed.,Indefinite,Innate,Thrown Large Spear +7,1,None,TRUE
 ,,,,,,,
