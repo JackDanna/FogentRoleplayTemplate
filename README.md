@@ -103,7 +103,7 @@ Link to Cogent Roleplay Website: [https://cogentroleplay.com/](https://cogentrol
     - [Defending against Injury with multiple Damage Types](#defending-against-injury-with-multiple-damage-types)
   - [Resource Pool Max Calculation](#resource-pool-max-calculation)
       - [Examples of Governing Vocation Resource Pool Max Results](#examples-of-governing-vocation-resource-pool-max-results)
-        - [Examples of Governing Skill Resource Pool Max Results](#examples-of-governing-skill-resource-pool-max-results)
+      - [Examples of Governing Skill Resource Pool Max Results](#examples-of-governing-skill-resource-pool-max-results)
   - [Resource Pool Effect](#resource-pool-effect)
   - [Combat Roll Effect](#combat-roll-effect)
     - [Combat Roll Dice Pool](#combat-roll-dice-pool)
@@ -1163,7 +1163,7 @@ Resource Pool Max Calculation Result = (Base Amount) + (Governing Vocation Resou
 |            5             |             13d6             |                     65                      |
 |            5             |             14d6             |                     70                      |
 
-##### Examples of Governing Skill Resource Pool Max Results
+#### Examples of Governing Skill Resource Pool Max Results
 
 | Governing Skill Level | Governing Skill Dice Pool | Governing Skill Resource Pool Max Result |
 | :-------------------: | :-----------------------: | :--------------------------------------: |
