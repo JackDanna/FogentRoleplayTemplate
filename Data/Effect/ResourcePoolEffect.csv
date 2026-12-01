@@ -62,7 +62,7 @@ Resource Pool: Bodkin Heavy Bolts,Ammunition for Combat Rolls.,Indefinite,Innate
 ,,,,,,,
 Resource Pool: Poison Blowgun Darts,Ammunition for Combat Rolls.,Indefinite,Innate,Poison Blowgun Dart,20,None,TRUE
 ,,,,,,,
-Resource Pool: Standard Sling Bullets,Ammunition for Combat Rolls.,Indefinite,Innate,Sling Bullet,20,None,TRUE
+Resource Pool: Standard Sling Bullets,Ammunition for Combat Rolls.,Indefinite,Innate,Sling Bullet,50,None,TRUE
 ,,,,,,,
 Resource Pool: Muzzleloading Pistol Cartridges,Ammunition for Combat Rolls.,Indefinite,Innate,Muzzleloading Pistol Cartridge,20,None,TRUE
 ,,,,,,,
@@ -78,7 +78,7 @@ Resource Pool: FMJ .308 Rounds,Ammunition for Combat Rolls.,Indefinite,Innate,FM
 ,,,,,,,
 Resource Pool: Buckshot 12 Gauge Shells,Ammunition for Combat Rolls.,Indefinite,Innate,Buckshot 12 Gauge Shell,20,None,TRUE
 ,,,,,,,
-Resource Pool: Explosive RPG Rounds,Ammunition for Combat Rolls.,Indefinite,Innate,Explosive RPG Round,20,None,TRUE
+Resource Pool: Explosive RPG Rounds,Ammunition for Combat Rolls.,Indefinite,Innate,Explosive RPG Round,1,None,TRUE
 ,,,,,,,
 ,,,,,,,
 ,,,,,,,
