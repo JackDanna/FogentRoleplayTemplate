@@ -14,7 +14,7 @@ Victory Level 3: Inflict Serious Injury,Inflict a Serious Injury causing -3d to 
 Victory Level 3: Double Disarm,The opponent loses two of their held items.,Instant,3 Victory Level wins
 Victory Level 3: Trip,"The opponent gains the Prone condition. The tripped opponent can declare they are attempting to regain their footing on a round they start Prone. Regaining their footing requires the downed opponent to use their entire movement speed for that round. At the end of the round they were regaining their footing, they can remove the Prone condition.",Instant,3 Victory Level wins
 ,,,
-Victory Level 4: Inflict Fatal Injury,Inflict a Fatal Injury causing -4d to STR/RFX/INT/CHA governed Dice Pools. The injury will lead to death very soon if untreated. The character inflicted with this injury is Physically Incapacitated (see the Narrative Effect).,Instant,4 Victory Level wins
+Victory Level 4: Inflict Fatal Injury,Inflict a Fatal Injury causing -4d to STR/RFX/INT/CHA governed Dice Pools. The injury will lead to death very soon if untreated. The character inflicted with this injury is Physically Incapacitated (see the Condition).,Instant,4 Victory Level wins
 Victory Level 4: Dismember,"The opponent loses an arm or leg, which counts as a Serious Injury. Not available to ranged combat rolls unless there is a narrative explanation of how a ranged attack could dismember (magic, explosive projectiles, etc.).",Instant,4 Victory Level wins
 Victory Level 4: Render Unconscious,"The opponent gains the Unconscious condition, which counts as a Medium Injury that persists even after they regain consciousness. This could be from head trauma, blood chokes, etc.",Instant,4 Victory Level wins
 ,,,
@@ -31,10 +31,10 @@ Condition: Grappled,"Disadvantage on STR/RFX governed Dice Pool rolls, except fo
 Condition: Prone,"Disadvantage on STR/RFX governed Dice Pool rolls that generally assume a character is standing (e.g. Combat Rolls, Evasion Rolls, Dexterity, Athletics, etc.). Disadvantage on ranged Combat Rolls made against a Prone character if the Narrator believes they would be a smaller target. For instance, shooting a prone opponent 10 feet away wouldn't have Disadvantage. However, shooting a prone sniper at range who is making themselves a small target would incur Disadvantage. Only able to crawl using their Climb Movement Speed.",Indefinite,?
 Condition: Restrained,Disadvantage on STR/RFX governed Dice Pool rolls. Can't move.,Indefinite,?
 Condition: Physically Incapacitated,Automatically fail STR/RFX governed Dice Pool rolls. Can't move.,Indefinite,?
-Condition: Stunned,Physically Incapacitated (see the Narrative Effect). Can't coherently speak.,1 Round,?
-Condition: Paralyzed,Physically Incapacitated (see the Narrative Effect). Can't speak. Aware of surroundings. The character becomes rigid.,Indefinite,?
-Condition: Unconscious,Physically Incapacitated (see the Narrative Effect). Can't speak. Unaware of surroundings. The character drops whatever they are holding and falls prone (see the Narrative Effect).,Indefinite,?
-Condition: Petrified,"Physically Incapacitated (see the Narrative Effect). Character is transformed, along with any non-magical object it is wearing or carrying, into a solid inanimate substance (usually stone). Its weight increases by a factor of ten, and it ceases aging. Can't speak. Serious Resistance to all damage. Complete Resistance to poison, necrosis, and disease, although a poison, necrosis, or disease already in its system is suspended, not neutralized.",Indefinite,?
+Condition: Stunned,Physically Incapacitated (see the Condition). Can't coherently speak.,1 Round,?
+Condition: Paralyzed,Physically Incapacitated (see the Condition). Can't speak. Aware of surroundings. The character becomes rigid.,Indefinite,?
+Condition: Unconscious,Physically Incapacitated (see the Condition). Can't speak. Unaware of surroundings. The character drops whatever they are holding and falls prone (see the Condition).,Indefinite,?
+Condition: Petrified,"Physically Incapacitated (see the Condition). Character is transformed, along with any non-magical object it is wearing or carrying, into a solid inanimate substance (usually stone). Its weight increases by a factor of ten, and it ceases aging. Can't speak. Serious Resistance to all damage. Complete Resistance to poison, necrosis, and disease, although a poison, necrosis, or disease already in its system is suspended, not neutralized.",Indefinite,?
 ,,,
 Condition Immunity: Staggered,Character is immune to the Staggered condition.,Indefinite,Innate
 Condition Immunity: Blinded,Character is immune to the Blinded condition.,Indefinite,Innate
