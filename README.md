@@ -2883,6 +2883,8 @@ At character creation, with the Narrator's approval, Player Characters gain an a
 
 At character creation, with the Narrator's approval, Player Characters gain an additional Attribute Point for each Disabling Characteristic they take that makes an Attribute's level -1.
 
+While a Disabling Characteristic is in effect, a Player Character cannot spend points to raise the Skill or Attribute it lowered; it stays at level -1 until the Disabling Characteristic is remedied through the narrative.
+
 ### Step 6: Determine your starting equipment
 
 If the Setting has a pre-built economy system, based on your character's backstory the Narrator will assign your socioeconomic status. Then you choose whether to roll for your wealth or take the average.
