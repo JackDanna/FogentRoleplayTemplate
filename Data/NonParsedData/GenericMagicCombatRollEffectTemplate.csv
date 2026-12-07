@@ -26,8 +26,8 @@ Dual-wielded {Skill} Penetrating Medium Melee,Dual-wielded,{Skill} Penetrating M
 One-handed {Skill} Medium Spear,One-handed,{Skill} Medium Spear,"{Resource}, 1",+2,+1d6,2,Melee,Quick,None,{DamageTypes},{Skill},"Javelin, short spear, large creature horns, etc.",1 Combat Round,{Skill}
 Dual-wielded {Skill} Medium Spear,Dual-wielded,{Skill} Medium Spear,"{Resource}, 1",+2,+2d6,2,Melee,Quick,None,{DamageTypes},{Skill},"Javelin, short spear, large creature horns, etc.",1 Combat Round,{Skill}
 ,,,,,,,,,,,,,,
-One-handed {Skill} Whip,One-handed,{Skill} Whip,"{Resource}, 1",+0,+0d6,0,Reach,Swift,None,{DamageTypes},{Skill},"Bullwhips, etc. Disadvantage while in confined spaces.",1 Combat Round,{Skill}
-Dual-wielded {Skill} Whip,Dual-wielded,{Skill} Whip,"{Resource}, 1",+0,+1d6,0,Reach,Swift +1,None,{DamageTypes},{Skill},"Bullwhips, etc. Disadvantage while in confined spaces.",1 Combat Round,{Skill}
+One-handed {Skill} Whip,One-handed,{Skill} Whip,"{Resource}, 1",+0,+0d6,0,"Reach (Normal), Melee (Disadvantage)",Swift,None,{DamageTypes},{Skill},"Bullwhips, etc.",1 Combat Round,{Skill}
+Dual-wielded {Skill} Whip,Dual-wielded,{Skill} Whip,"{Resource}, 1",+0,+1d6,0,"Reach (Normal), Melee (Disadvantage)",Swift +1,None,{DamageTypes},{Skill},"Bullwhips, etc.",1 Combat Round,{Skill}
 ,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,
 One-handed {Skill} Brutal Large Melee,One-handed,{Skill} Brutal Large Melee,"{Resource}, 1",+1,+0d6,1,Melee,Swift,None,{DamageTypes},{Skill},"Longsword, Ōdachi, etc.",1 Combat Round,{Skill}
@@ -43,17 +43,17 @@ One-handed {Skill} Large Spear,One-handed,{Skill} Large Spear,"{Resource}, 1",+2
 Two-handed {Skill} Large Spear,Two-handed,{Skill} Large Spear,"{Resource}, 1",+2,+2d6,3,Melee,Quick,None,{DamageTypes},{Skill},"Two-handed spear, etc.",1 Combat Round,{Skill}
 ,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,
-One-handed {Skill} Brutal Reach Melee,One-handed,{Skill} Brutal Reach Melee,"{Resource}, 2",+1,-1d,1,Reach,Swift,None,{DamageTypes},{Skill},"Greatsword, zweihänder, naginata, etc. Disadvantage while in confined spaces.",1 Combat Round,{Skill}
-Two-handed {Skill} Brutal Reach Melee,Two-handed,{Skill} Brutal Reach Melee,"{Resource}, 2",+1,+3d6,2,Reach,Swift,None,{DamageTypes},{Skill},"Greatsword, zweihänder, naginata, etc. Disadvantage while in confined spaces.",1 Combat Round,{Skill}
+One-handed {Skill} Brutal Reach Melee,One-handed,{Skill} Brutal Reach Melee,"{Resource}, 2",+1,-1d,1,"Reach (Normal), Melee (Disadvantage)",Swift,None,{DamageTypes},{Skill},"Greatsword, zweihänder, naginata, etc.",1 Combat Round,{Skill}
+Two-handed {Skill} Brutal Reach Melee,Two-handed,{Skill} Brutal Reach Melee,"{Resource}, 2",+1,+3d6,2,"Reach (Normal), Melee (Disadvantage)",Swift,None,{DamageTypes},{Skill},"Greatsword, zweihänder, naginata, etc.",1 Combat Round,{Skill}
 ,,,,,,,,,,,,,,
-One-handed {Skill} Balanced Reach Melee,One-handed,{Skill} Balanced Reach Melee,"{Resource}, 2",+0,-1d,2,Reach,Swift,None,{DamageTypes},{Skill},"Greatsword, zweihänder, naginata, halberd's spike, etc. Disadvantage while in confined spaces.",1 Combat Round,{Skill}
-Two-handed {Skill} Balanced Reach Melee,Two-handed,{Skill} Balanced Reach Melee,"{Resource}, 2",+0,+3d6,3,Reach,Swift,None,{DamageTypes},{Skill},"Greatsword, zweihänder, naginata, halberd's spike, etc. Disadvantage while in confined spaces.",1 Combat Round,{Skill}
+One-handed {Skill} Balanced Reach Melee,One-handed,{Skill} Balanced Reach Melee,"{Resource}, 2",+0,-1d,2,"Reach (Normal), Melee (Disadvantage)",Swift,None,{DamageTypes},{Skill},"Greatsword, zweihänder, naginata, halberd's spike, etc.",1 Combat Round,{Skill}
+Two-handed {Skill} Balanced Reach Melee,Two-handed,{Skill} Balanced Reach Melee,"{Resource}, 2",+0,+3d6,3,"Reach (Normal), Melee (Disadvantage)",Swift,None,{DamageTypes},{Skill},"Greatsword, zweihänder, naginata, halberd's spike, etc.",1 Combat Round,{Skill}
 ,,,,,,,,,,,,,,
-One-handed {Skill} Penetrating Reach Melee,One-handed,{Skill} Penetrating Reach Melee,"{Resource}, 2",-1,-1d,3,Reach,Swift,None,{DamageTypes},{Skill},"Poleaxe hammer, etc. Disadvantage while in confined spaces.",1 Combat Round,{Skill}
-Two-handed {Skill} Penetrating Reach Melee,Two-handed,{Skill} Penetrating Reach Melee,"{Resource}, 2",-1,+3d6,4,Reach,Swift,None,{DamageTypes},{Skill},"Poleaxe hammer, etc. Disadvantage while in confined spaces.",1 Combat Round,{Skill}
+One-handed {Skill} Penetrating Reach Melee,One-handed,{Skill} Penetrating Reach Melee,"{Resource}, 2",-1,-1d,3,"Reach (Normal), Melee (Disadvantage)",Swift,None,{DamageTypes},{Skill},"Poleaxe hammer, etc.",1 Combat Round,{Skill}
+Two-handed {Skill} Penetrating Reach Melee,Two-handed,{Skill} Penetrating Reach Melee,"{Resource}, 2",-1,+3d6,4,"Reach (Normal), Melee (Disadvantage)",Swift,None,{DamageTypes},{Skill},"Poleaxe hammer, etc.",1 Combat Round,{Skill}
 ,,,,,,,,,,,,,,
-One-handed {Skill} Reach Spear,One-handed,{Skill} Reach Spear,"{Resource}, 2",+2,-1d,2,Reach,Steady,None,{DamageTypes},{Skill},"Pike, lance, etc. Disadvantage while in confined spaces.",1 Combat Round,{Skill}
-Two-handed {Skill} Reach Spear,Two-handed,{Skill} Reach Spear,"{Resource}, 2",+2,+3d6,3,Reach,Steady,None,{DamageTypes},{Skill},"Pike, lance, etc. Disadvantage while in confined spaces.",1 Combat Round,{Skill}
+One-handed {Skill} Reach Spear,One-handed,{Skill} Reach Spear,"{Resource}, 2",+2,-1d,2,"Reach (Normal), Melee (Disadvantage)",Steady,None,{DamageTypes},{Skill},"Pike, lance, etc.",1 Combat Round,{Skill}
+Two-handed {Skill} Reach Spear,Two-handed,{Skill} Reach Spear,"{Resource}, 2",+2,+3d6,3,"Reach (Normal), Melee (Disadvantage)",Steady,None,{DamageTypes},{Skill},"Pike, lance, etc.",1 Combat Round,{Skill}
 ,,,,,,,,,,,,,,
 ,,,,,,,,,,,,,,
 One-handed {Skill} Thrown Brutal Close Melee,One-handed,{Skill} Thrown Brutal Close Melee,"{Resource}, 0",+1,+0d6,0,"Short (Normal), Short (Disadvantage), Short (Super Disadvantage)",Swift,None,{DamageTypes},{Skill},"Ninja stars, etc.",1 Combat Round,{Skill}

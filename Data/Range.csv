@@ -1,7 +1,8 @@
 Name,MinRangeBase,MinRangePerDice,MaxRangeBase,MaxRangePerDice
 Self,0,0,0,0
 Melee,0,0,5,0
-Reach,0,0,10,0
+Reach (Normal),5,0,10,0
+Melee (Disadvantage),0,0,5,0
 ,,,,
 Near (Normal),0,0,0,1.67
 Near (Disadvantage),0,1.67,0,3.34
